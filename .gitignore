@@ -6,4 +6,6 @@ __pycache__/*
 results/*
 runs/*
 datasets/*
-DCFedMF.zipsaved/
+DCFedMF.zip
+
+saved/
