@@ -2,6 +2,7 @@ import argparse
 import datetime
 import logging
 import os
+import pickle
 import time
 
 import numpy as np
@@ -36,6 +37,8 @@ if __name__ == '__main__':
     parser.add_argument('--num_round', type=int, default=100)
     parser.add_argument('--local_epoch', type=int, default=10)
     parser.add_argument('--tol', type=float, default=1e-4)
+    parser.add_argument('--patience', type=int, default=10)
+    parser.add_argument('--min_delta', type=float, default=1e-4)
     parser.add_argument('--batch_size', type=int, default=2048)
     parser.add_argument('--lr_network', type=float, default=5e-1)
     parser.add_argument('--lr_args', type=float, default=2e2)
@@ -52,7 +55,9 @@ if __name__ == '__main__':
     parser.add_argument('--comment', type=str, default='default')
     parser.add_argument('--on_server', type=bool, default=False)
     parser.add_argument('--vary_param', type=str, default='tanh')
-    parser.add_argument('--paper2_eps', type=str, default=None, choices=['nodp', '1', '0.1'])
+    parser.add_argument('--paper2_eps', type=str, default=None,
+                        choices=['nodp', '0.001', '0.005', '0.01', '0.05', '0.1',
+                                 '0.5', '1', '2', '3', '4', '5', '10'])
     parser.add_argument('--paper2_dir', type=str, default=None)
 
 
@@ -63,6 +68,8 @@ if __name__ == '__main__':
 
     # Config
     config = vars(args)
+    config['lr_network_init'] = config['lr_network']
+    config['lr_args_init'] = config['lr_args']
 
     if config['use_cuda']:
         torch.cuda.set_device(config['device_id'])
@@ -109,6 +116,7 @@ if __name__ == '__main__':
     # Initialize for training
     test_hrs, test_ndcgs, val_hrs, val_ndcgs, train_losses, val_recalls = [], [], [], [], [], []
     best_test_hr, final_test_round = 0, 0
+    best_val_recall, best_val_round, rounds_since_best = 0.0, 0, 0
     sparsity = []
 
     item_commonality = torch.nn.Embedding(num_embeddings=config['num_items'], embedding_dim=config['latent_dim'])
@@ -187,6 +195,51 @@ if __name__ == '__main__':
             val_ndcgs.append(ndcg)
             val_recalls.append(recall)
 
+            if recall > best_val_recall + config['min_delta']:
+                best_val_recall = recall
+                best_val_round = iteration + 1
+                rounds_since_best = 0
+            else:
+                rounds_since_best += 1
+                if rounds_since_best >= config['patience']:
+                    logging.info(
+                        '[EarlyStop] no val Recall@{} gain for {} rounds; '
+                        'best {:.4f} at round {}; stopping at round {}'.format(
+                            config['top_k'], config['patience'],
+                            best_val_recall, best_val_round, iteration + 1))
+                    break
+
+
+    # ---- Paper 2: final test evaluation + recommendation export ----
+    if config['paper2_eps'] is not None:
+        exclude = paper2_data.excludeFor('test')
+
+        test_hr, test_ndcg, test_recall = engine.federatedEvaluateFull(
+            exclude, paper2_data.test_items, config['top_k'])
+        logging.info(
+            '[FINAL][Test] HR@{} = {:.4f}, NDCG@{} = {:.4f}, Recall@{} = {:.4f}'.format(
+                config['top_k'], test_hr, config['top_k'], test_ndcg,
+                config['top_k'], test_recall))
+
+        recs = engine.federatedRecommend(exclude, config['top_k'])
+        export = {paper2_data.user_ids[u]: [paper2_data.item_ids[i] for i in items]
+                  for u, items in recs.items()}
+
+        eps_tag = 'nodp' if config['paper2_eps'] == 'nodp' else 'e' + config['paper2_eps']
+        export_dir = os.path.join('saved', config['data_file'].split('.')[0],
+                                  config['alias'], eps_tag)
+        os.makedirs(export_dir, exist_ok=True)
+        export_path = os.path.join(
+            export_dir, '{}-seed{}.pkl'.format(config['alias'], config['seed']))
+
+        tmp_path = export_path + '.tmp'
+        with open(tmp_path, 'wb') as f:
+            pickle.dump(export, f)
+        os.replace(tmp_path, export_path)
+
+        logging.info('[Export] {} users, top-{} each -> {}'.format(
+            len(export), config['top_k'], export_path))
+
 
 
     logging.info('--------------- The model training is finished ---------------')
@@ -215,6 +268,12 @@ if __name__ == '__main__':
         content['hr'] = val_hrs[-1]
         content['ndcg'] = val_ndcgs[-1]
         content['recall'] = val_recalls[-1]
+        content['test_hr'] = test_hr
+        content['test_ndcg'] = test_ndcg
+        content['test_recall'] = test_recall
+        content['best_val_recall'] = best_val_recall
+        content['best_val_round'] = best_val_round
+        content['stopped_round'] = len(val_recalls)
 
 
     # save useful data

@@ -31,6 +31,10 @@ class Paper2Data:
         self.train_items = self._groupItems(self.train)
         val = self._toIndices(_read_inter(os.path.join(data_dir, "ml1m.val.inter")))
         self.val_items = self._groupItems(val)
+        test = self._toIndices(_read_inter(os.path.join(data_dir, "ml1m.test.inter")))
+        self.test_items = self._groupItems(test)
+
+
 
     def _toIndices(self, df):
         df = df[df["user"].isin(self.user_index.keys()) & df["item"].isin(self.item_index.keys())]
@@ -44,6 +48,13 @@ class Paper2Data:
         for u, i in zip(df["userId"], df["itemId"]):
             items[int(u)].add(int(i))
         return items
+
+    def excludeFor(self, split):
+        """Items masked at ranking time. val -> train only. test -> train + val."""
+        if split == "val":
+            return self.train_items
+        return {u: self.train_items[u] | self.val_items[u]
+                for u in range(self.num_users)}
 
 
 class Paper2SampleGenerator(SampleGenerator):

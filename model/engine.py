@@ -334,3 +334,25 @@ class Engine(object):
             n_users += 1
 
         return hr_sum / n_users, ndcg_sum / n_users, recall_sum / n_users
+
+
+ 
+    @torch.no_grad()
+    def federatedRecommend(self, exclude_items, top_k):
+        """Top-k item indices per user, masking seen items.
+        Returns {user_index: [item_index, ...]} for every user."""
+        commonality = self.server_model_param['item_commonality.weight'].data.cpu()
+        default = self.model.state_dict()
+
+        recs = {}
+        for user in range(len(exclude_items)):
+            params = self.client_model_params.get(user, default)
+            personality = params['item_personality.weight'].data.cpu()
+            w = params['affine_output.weight'].data.cpu()
+            b = params['affine_output.bias'].data.cpu()
+            scores = ((personality + commonality) @ w.t() + b).view(-1)
+            seen = exclude_items.get(user)
+            if seen:
+                scores[list(seen)] = float('-inf')
+            recs[user] = torch.topk(scores, top_k).indices.tolist()
+        return recs   
