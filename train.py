@@ -58,6 +58,7 @@ if __name__ == '__main__':
     parser.add_argument('--paper2_eps', type=str, default=None,
                         choices=['nodp', '0.001', '0.005', '0.01', '0.05', '0.1',
                                  '0.5', '1', '2', '3', '4', '5', '10'])
+    parser.add_argument('--paper2_dir', type=str, default=None) 
     parser.add_argument('--paper2_name', type=str, default='ml1m',
                         help='filename stem, e.g. anime_t1 for anime_t1.train.inter')
 
