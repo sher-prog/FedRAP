@@ -58,8 +58,8 @@ if __name__ == '__main__':
     parser.add_argument('--paper2_eps', type=str, default=None,
                         choices=['nodp', '0.001', '0.005', '0.01', '0.05', '0.1',
                                  '0.5', '1', '2', '3', '4', '5', '10'])
-    parser.add_argument('--paper2_dir', type=str, default=None)
-
+    parser.add_argument('--paper2_name', type=str, default='ml1m',
+                        help='filename stem, e.g. anime_t1 for anime_t1.train.inter')
 
     args = parser.parse_args()
     if args.paper2_eps is not None and args.paper2_dir is None:
@@ -92,7 +92,8 @@ if __name__ == '__main__':
     if config['paper2_eps'] is None:
         ratings, config['num_users'], config['num_items'] = loadData('../datasets', config['dataset'], config['data_file'])
     else:
-        paper2_data = Paper2Data(config['paper2_dir'], config['paper2_eps'])
+        paper2_data = Paper2Data(config['paper2_dir'], config['paper2_eps'],
+                                 config['paper2_name'])
         config['num_users'] = paper2_data.num_users
         config['num_items'] = paper2_data.num_items
 

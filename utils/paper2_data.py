@@ -13,8 +13,12 @@ def _read_inter(path):
 
 
 class Paper2Data:
-    def __init__(self, data_dir, eps):
-        clean = _read_inter(os.path.join(data_dir, "ml1m.train.inter"))
+    def __init__(self, data_dir, eps, name="ml1m"):
+        self.name = name
+
+        def inter(suffix):
+            return os.path.join(data_dir, "{}.{}.inter".format(name, suffix))
+        clean = _read_inter(inter("train"))
         self.user_ids = sorted(clean["user"].unique(), key=int)
         self.item_ids = sorted(clean["item"].unique(), key=int)
         self.num_users = len(self.user_ids)
@@ -24,14 +28,14 @@ class Paper2Data:
         if eps == "nodp":
             raw = clean
         else:
-            raw = _read_inter(os.path.join(data_dir, "ml1m.train_e{}.inter".format(eps)))
+            raw = _read_inter(inter("train_e{}".format(eps)))
         self.train = self._toIndices(raw)
         self.train["rating"] = 1.0
         self.train["timestamp"] = 0
         self.train_items = self._groupItems(self.train)
-        val = self._toIndices(_read_inter(os.path.join(data_dir, "ml1m.val.inter")))
+        val = self._toIndices(_read_inter(inter("val")))
         self.val_items = self._groupItems(val)
-        test = self._toIndices(_read_inter(os.path.join(data_dir, "ml1m.test.inter")))
+        test = self._toIndices(_read_inter(inter("test")))
         self.test_items = self._groupItems(test)
 
 
