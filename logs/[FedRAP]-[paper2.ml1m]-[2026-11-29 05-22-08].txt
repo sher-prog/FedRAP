@@ -1,0 +1,241 @@
+26-11-29 05:22-INFO-{'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'patience': 10, 'min_delta': 0.0001, 'batch_size': 2048, 'lr_network': 0.5, 'lr_args': 200.0, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.1, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 1, 'type': 'grid', 'comment': 'grid_e1_s1', 'on_server': False, 'vary_param': 'fixed', 'paper2_eps': '1', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'lr_network_init': 0.5, 'lr_args_init': 200.0, 'num_users': 6035, 'num_items': 3430}
+26-11-29 05:22-INFO---------------- Round 1 starts ! ---------------
+26-11-29 05:23-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 109.7438
+26-11-29 05:23-INFO-[Epoch 1/100][Train] Loss = 0.3477, Sparsity = 0.0001
+26-11-29 05:24-INFO-[Epoch 1/100][Val] HR@10 = 0.0514, NDCG@10 = 0.0052, Recall@10 = 0.0028
+26-11-29 05:24-INFO---------------- Round 2 starts ! ---------------
+26-11-29 05:28-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.8028
+26-11-29 05:28-INFO-[Epoch 2/100][Train] Loss = 0.2126, Sparsity = 0.0001
+26-11-29 05:28-INFO-[Epoch 2/100][Val] HR@10 = 0.0539, NDCG@10 = 0.0054, Recall@10 = 0.0029
+26-11-29 05:28-INFO---------------- Round 3 starts ! ---------------
+26-11-29 05:32-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.8327
+26-11-29 05:32-INFO-[Epoch 3/100][Train] Loss = 0.1561, Sparsity = 0.0001
+26-11-29 05:32-INFO-[Epoch 3/100][Val] HR@10 = 0.0522, NDCG@10 = 0.0052, Recall@10 = 0.0028
+26-11-29 05:32-INFO---------------- Round 4 starts ! ---------------
+26-11-29 05:36-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 201.5230
+26-11-29 05:36-INFO-[Epoch 4/100][Train] Loss = 0.1221, Sparsity = 0.0001
+26-11-29 05:36-INFO-[Epoch 4/100][Val] HR@10 = 0.0582, NDCG@10 = 0.0060, Recall@10 = 0.0032
+26-11-29 05:36-INFO---------------- Round 5 starts ! ---------------
+26-11-29 05:40-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 210.3932
+26-11-29 05:40-INFO-[Epoch 5/100][Train] Loss = 0.0997, Sparsity = 0.0002
+26-11-29 05:41-INFO-[Epoch 5/100][Val] HR@10 = 0.0608, NDCG@10 = 0.0064, Recall@10 = 0.0034
+26-11-29 05:41-INFO---------------- Round 6 starts ! ---------------
+26-11-29 05:44-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.0363
+26-11-29 05:44-INFO-[Epoch 6/100][Train] Loss = 0.0842, Sparsity = 0.0002
+26-11-29 05:45-INFO-[Epoch 6/100][Val] HR@10 = 0.0664, NDCG@10 = 0.0071, Recall@10 = 0.0039
+26-11-29 05:45-INFO---------------- Round 7 starts ! ---------------
+26-11-29 05:48-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.8259
+26-11-29 05:48-INFO-[Epoch 7/100][Train] Loss = 0.0729, Sparsity = 0.0003
+26-11-29 05:49-INFO-[Epoch 7/100][Val] HR@10 = 0.0706, NDCG@10 = 0.0075, Recall@10 = 0.0041
+26-11-29 05:49-INFO---------------- Round 8 starts ! ---------------
+26-11-29 05:52-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.6072
+26-11-29 05:52-INFO-[Epoch 8/100][Train] Loss = 0.0643, Sparsity = 0.0003
+26-11-29 05:53-INFO-[Epoch 8/100][Val] HR@10 = 0.0759, NDCG@10 = 0.0080, Recall@10 = 0.0047
+26-11-29 05:53-INFO---------------- Round 9 starts ! ---------------
+26-11-29 05:56-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.3526
+26-11-29 05:56-INFO-[Epoch 9/100][Train] Loss = 0.0576, Sparsity = 0.0004
+26-11-29 05:57-INFO-[Epoch 9/100][Val] HR@10 = 0.0790, NDCG@10 = 0.0085, Recall@10 = 0.0049
+26-11-29 05:57-INFO---------------- Round 10 starts ! ---------------
+26-11-29 06:00-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.3323
+26-11-29 06:00-INFO-[Epoch 10/100][Train] Loss = 0.0521, Sparsity = 0.0004
+26-11-29 06:01-INFO-[Epoch 10/100][Val] HR@10 = 0.0848, NDCG@10 = 0.0092, Recall@10 = 0.0055
+26-11-29 06:01-INFO---------------- Round 11 starts ! ---------------
+26-11-29 06:05-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 208.0687
+26-11-29 06:05-INFO-[Epoch 11/100][Train] Loss = 0.0477, Sparsity = 0.0005
+26-11-29 06:05-INFO-[Epoch 11/100][Val] HR@10 = 0.0961, NDCG@10 = 0.0106, Recall@10 = 0.0064
+26-11-29 06:05-INFO---------------- Round 12 starts ! ---------------
+26-11-29 06:09-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.6980
+26-11-29 06:09-INFO-[Epoch 12/100][Train] Loss = 0.0441, Sparsity = 0.0007
+26-11-29 06:09-INFO-[Epoch 12/100][Val] HR@10 = 0.1067, NDCG@10 = 0.0120, Recall@10 = 0.0074
+26-11-29 06:09-INFO---------------- Round 13 starts ! ---------------
+26-11-29 06:13-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 201.3366
+26-11-29 06:13-INFO-[Epoch 13/100][Train] Loss = 0.0410, Sparsity = 0.0007
+26-11-29 06:13-INFO-[Epoch 13/100][Val] HR@10 = 0.1210, NDCG@10 = 0.0137, Recall@10 = 0.0085
+26-11-29 06:13-INFO---------------- Round 14 starts ! ---------------
+26-11-29 06:17-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 213.0041
+26-11-29 06:17-INFO-[Epoch 14/100][Train] Loss = 0.0385, Sparsity = 0.0007
+26-11-29 06:17-INFO-[Epoch 14/100][Val] HR@10 = 0.1289, NDCG@10 = 0.0151, Recall@10 = 0.0093
+26-11-29 06:17-INFO---------------- Round 15 starts ! ---------------
+26-11-29 06:21-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.0909
+26-11-29 06:21-INFO-[Epoch 15/100][Train] Loss = 0.0363, Sparsity = 0.0009
+26-11-29 06:22-INFO-[Epoch 15/100][Val] HR@10 = 0.1465, NDCG@10 = 0.0177, Recall@10 = 0.0109
+26-11-29 06:22-INFO---------------- Round 16 starts ! ---------------
+26-11-29 06:25-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.7926
+26-11-29 06:25-INFO-[Epoch 16/100][Train] Loss = 0.0344, Sparsity = 0.0010
+26-11-29 06:26-INFO-[Epoch 16/100][Val] HR@10 = 0.1596, NDCG@10 = 0.0200, Recall@10 = 0.0125
+26-11-29 06:26-INFO---------------- Round 17 starts ! ---------------
+26-11-29 06:29-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 212.5929
+26-11-29 06:29-INFO-[Epoch 17/100][Train] Loss = 0.0328, Sparsity = 0.0011
+26-11-29 06:30-INFO-[Epoch 17/100][Val] HR@10 = 0.1768, NDCG@10 = 0.0228, Recall@10 = 0.0143
+26-11-29 06:30-INFO---------------- Round 18 starts ! ---------------
+26-11-29 06:33-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 210.7955
+26-11-29 06:33-INFO-[Epoch 18/100][Train] Loss = 0.0314, Sparsity = 0.0011
+26-11-29 06:34-INFO-[Epoch 18/100][Val] HR@10 = 0.1909, NDCG@10 = 0.0257, Recall@10 = 0.0161
+26-11-29 06:34-INFO---------------- Round 19 starts ! ---------------
+26-11-29 06:38-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.4979
+26-11-29 06:38-INFO-[Epoch 19/100][Train] Loss = 0.0302, Sparsity = 0.0014
+26-11-29 06:38-INFO-[Epoch 19/100][Val] HR@10 = 0.2088, NDCG@10 = 0.0288, Recall@10 = 0.0182
+26-11-29 06:38-INFO---------------- Round 20 starts ! ---------------
+26-11-29 06:42-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 203.6310
+26-11-29 06:42-INFO-[Epoch 20/100][Train] Loss = 0.0292, Sparsity = 0.0016
+26-11-29 06:42-INFO-[Epoch 20/100][Val] HR@10 = 0.2177, NDCG@10 = 0.0310, Recall@10 = 0.0197
+26-11-29 06:42-INFO---------------- Round 21 starts ! ---------------
+26-11-29 06:46-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 202.2585
+26-11-29 06:46-INFO-[Epoch 21/100][Train] Loss = 0.0282, Sparsity = 0.0018
+26-11-29 06:46-INFO-[Epoch 21/100][Val] HR@10 = 0.2371, NDCG@10 = 0.0345, Recall@10 = 0.0219
+26-11-29 06:46-INFO---------------- Round 22 starts ! ---------------
+26-11-29 06:50-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 201.0102
+26-11-29 06:50-INFO-[Epoch 22/100][Train] Loss = 0.0274, Sparsity = 0.0019
+26-11-29 06:50-INFO-[Epoch 22/100][Val] HR@10 = 0.2504, NDCG@10 = 0.0372, Recall@10 = 0.0236
+26-11-29 06:50-INFO---------------- Round 23 starts ! ---------------
+26-11-29 06:54-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.2657
+26-11-29 06:54-INFO-[Epoch 23/100][Train] Loss = 0.0266, Sparsity = 0.0023
+26-11-29 06:54-INFO-[Epoch 23/100][Val] HR@10 = 0.2633, NDCG@10 = 0.0396, Recall@10 = 0.0250
+26-11-29 06:54-INFO---------------- Round 24 starts ! ---------------
+26-11-29 06:58-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 210.8144
+26-11-29 06:58-INFO-[Epoch 24/100][Train] Loss = 0.0260, Sparsity = 0.0025
+26-11-29 06:59-INFO-[Epoch 24/100][Val] HR@10 = 0.2749, NDCG@10 = 0.0422, Recall@10 = 0.0267
+26-11-29 06:59-INFO---------------- Round 25 starts ! ---------------
+26-11-29 07:02-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 203.8906
+26-11-29 07:02-INFO-[Epoch 25/100][Train] Loss = 0.0254, Sparsity = 0.0028
+26-11-29 07:03-INFO-[Epoch 25/100][Val] HR@10 = 0.2895, NDCG@10 = 0.0450, Recall@10 = 0.0284
+26-11-29 07:03-INFO---------------- Round 26 starts ! ---------------
+26-11-29 07:06-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 202.8830
+26-11-29 07:06-INFO-[Epoch 26/100][Train] Loss = 0.0249, Sparsity = 0.0031
+26-11-29 07:07-INFO-[Epoch 26/100][Val] HR@10 = 0.3007, NDCG@10 = 0.0469, Recall@10 = 0.0298
+26-11-29 07:07-INFO---------------- Round 27 starts ! ---------------
+26-11-29 07:10-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.4926
+26-11-29 07:10-INFO-[Epoch 27/100][Train] Loss = 0.0244, Sparsity = 0.0029
+26-11-29 07:11-INFO-[Epoch 27/100][Val] HR@10 = 0.3163, NDCG@10 = 0.0493, Recall@10 = 0.0316
+26-11-29 07:11-INFO---------------- Round 28 starts ! ---------------
+26-11-29 07:14-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.2998
+26-11-29 07:14-INFO-[Epoch 28/100][Train] Loss = 0.0240, Sparsity = 0.0037
+26-11-29 07:15-INFO-[Epoch 28/100][Val] HR@10 = 0.3306, NDCG@10 = 0.0514, Recall@10 = 0.0332
+26-11-29 07:15-INFO---------------- Round 29 starts ! ---------------
+26-11-29 07:18-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.4959
+26-11-29 07:18-INFO-[Epoch 29/100][Train] Loss = 0.0236, Sparsity = 0.0039
+26-11-29 07:19-INFO-[Epoch 29/100][Val] HR@10 = 0.3379, NDCG@10 = 0.0532, Recall@10 = 0.0345
+26-11-29 07:19-INFO---------------- Round 30 starts ! ---------------
+26-11-29 07:22-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 203.2995
+26-11-29 07:22-INFO-[Epoch 30/100][Train] Loss = 0.0233, Sparsity = 0.0043
+26-11-29 07:23-INFO-[Epoch 30/100][Val] HR@10 = 0.3483, NDCG@10 = 0.0549, Recall@10 = 0.0360
+26-11-29 07:23-INFO---------------- Round 31 starts ! ---------------
+26-11-29 07:27-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 219.5754
+26-11-29 07:27-INFO-[Epoch 31/100][Train] Loss = 0.0230, Sparsity = 0.0038
+26-11-29 07:27-INFO-[Epoch 31/100][Val] HR@10 = 0.3602, NDCG@10 = 0.0567, Recall@10 = 0.0372
+26-11-29 07:27-INFO---------------- Round 32 starts ! ---------------
+26-11-29 07:31-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.7962
+26-11-29 07:31-INFO-[Epoch 32/100][Train] Loss = 0.0227, Sparsity = 0.0048
+26-11-29 07:31-INFO-[Epoch 32/100][Val] HR@10 = 0.3650, NDCG@10 = 0.0578, Recall@10 = 0.0383
+26-11-29 07:31-INFO---------------- Round 33 starts ! ---------------
+26-11-29 07:35-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 208.1788
+26-11-29 07:35-INFO-[Epoch 33/100][Train] Loss = 0.0224, Sparsity = 0.0053
+26-11-29 07:36-INFO-[Epoch 33/100][Val] HR@10 = 0.3647, NDCG@10 = 0.0583, Recall@10 = 0.0388
+26-11-29 07:36-INFO---------------- Round 34 starts ! ---------------
+26-11-29 07:39-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.0795
+26-11-29 07:39-INFO-[Epoch 34/100][Train] Loss = 0.0222, Sparsity = 0.0051
+26-11-29 07:40-INFO-[Epoch 34/100][Val] HR@10 = 0.3733, NDCG@10 = 0.0595, Recall@10 = 0.0399
+26-11-29 07:40-INFO---------------- Round 35 starts ! ---------------
+26-11-29 07:43-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 201.7785
+26-11-29 07:43-INFO-[Epoch 35/100][Train] Loss = 0.0220, Sparsity = 0.0055
+26-11-29 07:44-INFO-[Epoch 35/100][Val] HR@10 = 0.3800, NDCG@10 = 0.0603, Recall@10 = 0.0406
+26-11-29 07:44-INFO---------------- Round 36 starts ! ---------------
+26-11-29 07:47-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 209.2299
+26-11-29 07:47-INFO-[Epoch 36/100][Train] Loss = 0.0218, Sparsity = 0.0062
+26-11-29 07:48-INFO-[Epoch 36/100][Val] HR@10 = 0.3828, NDCG@10 = 0.0610, Recall@10 = 0.0414
+26-11-29 07:48-INFO---------------- Round 37 starts ! ---------------
+26-11-29 07:51-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.9263
+26-11-29 07:51-INFO-[Epoch 37/100][Train] Loss = 0.0216, Sparsity = 0.0068
+26-11-29 07:52-INFO-[Epoch 37/100][Val] HR@10 = 0.3619, NDCG@10 = 0.0568, Recall@10 = 0.0403
+26-11-29 07:52-INFO---------------- Round 38 starts ! ---------------
+26-11-29 07:56-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.6973
+26-11-29 07:56-INFO-[Epoch 38/100][Train] Loss = 0.0215, Sparsity = 0.0071
+26-11-29 07:56-INFO-[Epoch 38/100][Val] HR@10 = 0.3957, NDCG@10 = 0.0629, Recall@10 = 0.0428
+26-11-29 07:56-INFO---------------- Round 39 starts ! ---------------
+26-11-29 08:00-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 202.7028
+26-11-29 08:00-INFO-[Epoch 39/100][Train] Loss = 0.0213, Sparsity = 0.0072
+26-11-29 08:00-INFO-[Epoch 39/100][Val] HR@10 = 0.3985, NDCG@10 = 0.0630, Recall@10 = 0.0430
+26-11-29 08:00-INFO---------------- Round 40 starts ! ---------------
+26-11-29 08:04-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 204.1922
+26-11-29 08:04-INFO-[Epoch 40/100][Train] Loss = 0.0212, Sparsity = 0.0073
+26-11-29 08:04-INFO-[Epoch 40/100][Val] HR@10 = 0.3983, NDCG@10 = 0.0631, Recall@10 = 0.0434
+26-11-29 08:04-INFO---------------- Round 41 starts ! ---------------
+26-11-29 08:08-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 213.8967
+26-11-29 08:08-INFO-[Epoch 41/100][Train] Loss = 0.0210, Sparsity = 0.0073
+26-11-29 08:09-INFO-[Epoch 41/100][Val] HR@10 = 0.3992, NDCG@10 = 0.0633, Recall@10 = 0.0438
+26-11-29 08:09-INFO---------------- Round 42 starts ! ---------------
+26-11-29 08:12-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 199.4199
+26-11-29 08:12-INFO-[Epoch 42/100][Train] Loss = 0.0209, Sparsity = 0.0078
+26-11-29 08:13-INFO-[Epoch 42/100][Val] HR@10 = 0.4013, NDCG@10 = 0.0635, Recall@10 = 0.0442
+26-11-29 08:13-INFO---------------- Round 43 starts ! ---------------
+26-11-29 08:16-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.2726
+26-11-29 08:16-INFO-[Epoch 43/100][Train] Loss = 0.0208, Sparsity = 0.0088
+26-11-29 08:17-INFO-[Epoch 43/100][Val] HR@10 = 0.3975, NDCG@10 = 0.0629, Recall@10 = 0.0439
+26-11-29 08:17-INFO---------------- Round 44 starts ! ---------------
+26-11-29 08:20-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.5971
+26-11-29 08:20-INFO-[Epoch 44/100][Train] Loss = 0.0207, Sparsity = 0.0088
+26-11-29 08:21-INFO-[Epoch 44/100][Val] HR@10 = 0.3959, NDCG@10 = 0.0622, Recall@10 = 0.0438
+26-11-29 08:21-INFO---------------- Round 45 starts ! ---------------
+26-11-29 08:24-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 208.2213
+26-11-29 08:24-INFO-[Epoch 45/100][Train] Loss = 0.0206, Sparsity = 0.0091
+26-11-29 08:25-INFO-[Epoch 45/100][Val] HR@10 = 0.3957, NDCG@10 = 0.0624, Recall@10 = 0.0440
+26-11-29 08:25-INFO---------------- Round 46 starts ! ---------------
+26-11-29 08:28-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.1188
+26-11-29 08:28-INFO-[Epoch 46/100][Train] Loss = 0.0205, Sparsity = 0.0092
+26-11-29 08:29-INFO-[Epoch 46/100][Val] HR@10 = 0.3907, NDCG@10 = 0.0619, Recall@10 = 0.0436
+26-11-29 08:29-INFO---------------- Round 47 starts ! ---------------
+26-11-29 08:33-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.6667
+26-11-29 08:33-INFO-[Epoch 47/100][Train] Loss = 0.0205, Sparsity = 0.0099
+26-11-29 08:33-INFO-[Epoch 47/100][Val] HR@10 = 0.3906, NDCG@10 = 0.0619, Recall@10 = 0.0434
+26-11-29 08:33-INFO---------------- Round 48 starts ! ---------------
+26-11-29 08:37-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 209.5767
+26-11-29 08:37-INFO-[Epoch 48/100][Train] Loss = 0.0204, Sparsity = 0.0105
+26-11-29 08:37-INFO-[Epoch 48/100][Val] HR@10 = 0.3912, NDCG@10 = 0.0622, Recall@10 = 0.0433
+26-11-29 08:37-INFO---------------- Round 49 starts ! ---------------
+26-11-29 08:41-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.1711
+26-11-29 08:41-INFO-[Epoch 49/100][Train] Loss = 0.0203, Sparsity = 0.0108
+26-11-29 08:41-INFO-[Epoch 49/100][Val] HR@10 = 0.3904, NDCG@10 = 0.0618, Recall@10 = 0.0432
+26-11-29 08:41-INFO---------------- Round 50 starts ! ---------------
+26-11-29 08:45-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 205.2012
+26-11-29 08:45-INFO-[Epoch 50/100][Train] Loss = 0.0203, Sparsity = 0.0109
+26-11-29 08:46-INFO-[Epoch 50/100][Val] HR@10 = 0.3854, NDCG@10 = 0.0615, Recall@10 = 0.0432
+26-11-29 08:46-INFO---------------- Round 51 starts ! ---------------
+26-11-29 08:49-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 207.3895
+26-11-29 08:49-INFO-[Epoch 51/100][Train] Loss = 0.0202, Sparsity = 0.0114
+26-11-29 08:50-INFO-[Epoch 51/100][Val] HR@10 = 0.3849, NDCG@10 = 0.0614, Recall@10 = 0.0430
+26-11-29 08:50-INFO---------------- Round 52 starts ! ---------------
+26-11-29 08:53-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 201.2650
+26-11-29 08:53-INFO-[Epoch 52/100][Train] Loss = 0.0202, Sparsity = 0.0117
+26-11-29 08:54-INFO-[Epoch 52/100][Val] HR@10 = 0.3786, NDCG@10 = 0.0604, Recall@10 = 0.0426
+26-11-29 08:54-INFO-[EarlyStop] no val Recall@10 gain for 10 rounds; b26-11-29 08:57-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 175.8433
+26-11-29 08:57-INFO-[Epoch 53/100][Train] Loss = 0.0199, Sparsity = 0.0140
+26-11-29 08:57-INFO-[Epoch 53/100][Val] HR@10 = 0.3722, NDCG@10 = 0.0604, Recall@10 = 0.0426
+26-11-29 08:57-INFO---------------- Round 54 starts ! ---------------
+26-11-29 08:59-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 130.4524
+26-11-29 08:59-INFO-[Epoch 54/100][Train] Loss = 0.0199, Sparsity = 0.0145
+26-11-29 09:00-INFO-[Epoch 54/100][Val] HR@10 = 0.3705, NDCG@10 = 0.0603, Recall@10 = 0.0423
+26-11-29 09:00-INFO---------------- Round 55 starts ! ---------------
+26-11-29 09:02-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 125.3604
+26-11-29 09:02-INFO-[Epoch 55/100][Train] Loss = 0.0198, Sparsity = 0.0145
+26-11-29 09:02-INFO-[Epoch 55/100][Val] HR@10 = 0.3740, NDCG@10 = 0.0608, Recall@10 = 0.0428
+26-11-29 09:02-INFO---------------- Round 56 starts ! ---------------
+26-11-29 09:04-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 122.8817
+26-11-29 09:04-INFO-[Epoch 56/100][Train] Loss = 0.0198, Sparsity = 0.0159
+26-11-29 09:05-INFO-[Epoch 56/100][Val] HR@10 = 0.3702, NDCG@10 = 0.0603, Recall@10 = 0.0424
+26-11-29 09:05-INFO---------------- Round 57 starts ! ---------------
+26-11-29 09:07-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 122.3386
+26-11-29 09:07-INFO-[Epoch 57/100][Train] Loss = 0.0198, Sparsity = 0.0161
+26-11-29 09:07-INFO-[Epoch 57/100][Val] HR@10 = 0.3672, NDCG@10 = 0.0596, Recall@10 = 0.0420
+26-11-29 09:07-INFO---------------- Round 58 starts ! ---------------
+26-11-29 09:09-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 120.6200
+26-11-29 09:09-INFO-[Epoch 58/100][Train] Loss = 0.0197, Sparsity = 0.0166
+26-11-29 09:09-INFO-[Epoch 58/100][Val] HR@10 = 0.3660, NDCG@10 = 0.0589, Recall@10 = 0.0417
+26-11-29 09:09-INFO-[EarlyStop] no val Recall@10 gain for 10 rounds; best 0.0437 at round 48; stopping at round 58
+26-11-29 09:09-INFO-[FINAL][Test] HR@10 = 0.3728, NDCG@10 = 0.0606, Recall@10 = 0.0426
+26-11-29 09:09-INFO-[Export] 6035 users, top-10 each -> saved/ml1m/FedRAP/e1/FedRAP-seed1.pkl
+26-11-29 09:09-INFO---------------- The model training is finished ---------------
+26-11-29 09:09-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 11423.8596
+26-11-29 09:09-INFO-{'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'patience': 10, 'min_delta': 0.0001, 'batch_size': 2048, 'lr_network': 0.08545364492590961, 'lr_args': 34.181457970363816, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.1, 'regular': 'l1', 'seed': 1, 'type': 'grid', 'comment': 'grid_e1_s1', 'on_server': False, 'vary_param': 'fixed', 'paper2_eps': '1', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'lr_network_init': 0.5, 'lr_args_init': 200.0, 'num_users': 6035, 'num_items': 3430}
+26-11-29 09:09-INFO-hit_list: []
+26-11-29 09:09-INFO-ndcg_list: []
+26-11-29 09:09-INFO-Paper2 mode (eps=1): final-round val HR@10 = 0.3660, NDCG@10 = 0.0589, Recall@10 = 0.0417

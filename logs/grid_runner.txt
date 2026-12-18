@@ -1,0 +1,52 @@
+launch grid_enodp_s0  16:45:36
+launch grid_enodp_s1  16:45:36
+launch grid_e0.01_s0  20:47:27
+launch grid_e0.01_s1  20:47:27
+launch grid_e0.1_s0  01:10:04
+launch grid_e0.1_s1  01:10:04
+launch grid_e1_s0  05:22:06
+launch grid_e1_s1  05:22:06
+
+=== baselines per epsilon ===
+split=test  eps=nodp  users=6035  items=3430  seed=0
+model            HR@10   NDCG@10 Recall@10   users
+Random          0.0550    0.0062    0.0028    6035
+  exported 6035 users, top-10 -> saved/ml1m/Random/nodp/Random-seed0.pkl
+Popularity      0.6113    0.1579    0.0828    6035
+  exported 6035 users, top-10 -> saved/ml1m/Popularity/nodp/Popularity-seed0.pkl
+split=test  eps=0.01  users=6035  items=3430  seed=0
+model            HR@10   NDCG@10 Recall@10   users
+Random          0.0570    0.0062    0.0028    6035
+  exported 6035 users, top-10 -> saved/ml1m/Random/e0.01/Random-seed0.pkl
+Popularity      0.5728    0.1215    0.0712    6035
+  exported 6035 users, top-10 -> saved/ml1m/Popularity/e0.01/Popularity-seed0.pkl
+split=test  eps=0.1  users=6035  items=3430  seed=0
+model            HR@10   NDCG@10 Recall@10   users
+Random          0.0568    0.0062    0.0030    6035
+  exported 6035 users, top-10 -> saved/ml1m/Random/e0.1/Random-seed0.pkl
+Popularity      0.5753    0.1223    0.0717    6035
+  exported 6035 users, top-10 -> saved/ml1m/Popularity/e0.1/Popularity-seed0.pkl
+split=test  eps=1  users=6035  items=3430  seed=0
+model            HR@10   NDCG@10 Recall@10   users
+Random          0.0567    0.0061    0.0027    6035
+  exported 6035 users, top-10 -> saved/ml1m/Random/e1/Random-seed0.pkl
+Popularity      0.5947    0.1364    0.0770    6035
+  exported 6035 users, top-10 -> saved/ml1m/Popularity/e1/Popularity-seed0.pkl
+
+=== summary ===
+run              lambda  eps   seed  rounds_run  best_val_recall  best_val_round  test_recall  peak_rss_gb
+grid_e0.01_s0    0.0     0.01  0     62          0.0389           52              0.0392       1.92       
+grid_e0.01_s1    0.0     0.01  1     62          0.0375           52              0.0377       1.98       
+grid_e0.1_s0     0.0     0.1   0     62          0.0398           54              0.0405       2.78       
+grid_e0.1_s1     0.0     0.1   1     60          0.0377           50              0.0367       1.9        
+grid_e1_s0       0.0     1     0     52          0.0442           42              0.0468       1.9        
+grid_e1_s1       0.0     1     1     58          0.0437           48              0.0426       2.7        
+grid_enodp_s0    0.0     nodp  0     56          0.0495           46              0.0504       1.77       
+lam0.0_seed0     0.0     nodp  0     56          0.0495           46              0.0504       None       
+grid_enodp_s1    0.0     nodp  1     57          0.0492           47              0.0482       2.64       
+lam0.001_seed0   0.001   nodp  0     56          0.0494           46              0.0504       None       
+flat100_lam0.01  0.01    nodp  0     100         0.0477           41              None         2.19       
+pilot100_lam0.1  0.1     nodp  0     100         0.0176           97              None         2.25       
+
+12 runs -> results/summary.csv
+grid finished 09:10:03

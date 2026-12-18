@@ -1,0 +1,10 @@
+26-11-28 16:31-INFO-{'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'patience': 10, 'min_delta': 0.0001, 'batch_size': 2048, 'lr_network': 0.5, 'lr_args': 200.0, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.1, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'grid', 'comment': 'grid_enodp_s0', 'on_server': False, 'vary_param': 'fixed', 'paper2_eps': 'nodp', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'lr_network_init': 0.5, 'lr_args_init': 200.0, 'num_users': 6035, 'num_items': 3430}
+26-11-28 16:31-INFO---------------- Round 1 starts ! ---------------
+26-11-28 16:34-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 206.1406
+26-11-28 16:34-INFO-[Epoch 1/100][Train] Loss = 0.3488, Sparsity = 0.0001
+26-11-28 16:35-INFO-[Epoch 1/100][Val] HR@10 = 0.0583, NDCG@10 = 0.0058, Recall@10 = 0.0032
+26-11-28 16:35-INFO---------------- Round 2 starts ! ---------------
+26-11-28 16:40-INFO-[paper2/ml1m.dat][FedRAP] Time consuming: 265.8861
+26-11-28 16:40-INFO-[Epoch 2/100][Train] Loss = 0.2123, Sparsity = 0.0001
+26-11-28 16:40-INFO-[Epoch 2/100][Val] HR@10 = 0.0601, NDCG@10 = 0.0062, Recall@10 = 0.0033
+26-11-28 16:40-INFO---------------- Round 3 starts ! ---------------

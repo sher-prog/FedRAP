@@ -1,0 +1,19 @@
+26-11-11 14:04-INFO-The number of users: 5950, and of items: 3532.
+26-11-11 14:04-INFO-There are total 574619 interactions, the sparsity is 97.27%.
+26-11-11 14:04-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-1m.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 2, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 0.0001, 'lr_args': 1000.0, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.001, 'mu': 0.001, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'seed', 'comment': 'time_ml1m', 'on_server': False, 'vary_param': 'tanh', 'num_users': 5950, 'num_items': 3532}
+26-11-11 14:04-INFO---------------- Round 1 starts ! ---------------
+26-11-11 14:08-INFO-[movielens/ml-1m.dat][FedRAP] Time consuming: 217.6914
+26-11-11 14:08-INFO-[Epoch 1/2][Train] Loss = 0.2240, Sparsity = 0.0000
+26-11-11 14:10-INFO-[Epoch 1/2][Test] HR@10 = 0.1442, NDCG@10 = 0.0596
+26-11-11 14:11-INFO-[Epoch 1/2][Validation] HR@10 = 0.0978, NDCG@10 = 0.0466
+26-11-11 14:11-INFO---------------- Round 2 starts ! ---------------
+26-11-11 14:18-INFO-[movielens/ml-1m.dat][FedRAP] Time consuming: 406.2361
+26-11-11 14:18-INFO-[Epoch 2/2][Train] Loss = 0.1891, Sparsity = 0.0000
+26-11-11 14:20-INFO-[Epoch 2/2][Test] HR@10 = 0.1808, NDCG@10 = 0.0773
+26-11-11 14:22-INFO-[Epoch 2/2][Validation] HR@10 = 0.1203, NDCG@10 = 0.0581
+26-11-11 14:22-INFO---------------- The model training is finished ---------------
+26-11-11 14:22-INFO-[movielens/ml-1m.dat][FedRAP] Time consuming: 623.9275
+26-11-11 14:22-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-1m.dat', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 2, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 9.409e-05, 'lr_args': 940.9, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.001, 'mu': 0.001, 'regular': 'l1', 'seed': 0, 'type': 'seed', 'comment': 'time_ml1m', 'on_server': False, 'vary_param': 'tanh', 'num_users': 5950, 'num_items': 3532}
+26-11-11 14:22-INFO-hit_list: [0.1442016806722689, 0.18084033613445377]
+26-11-11 14:22-INFO-ndcg_list: [np.float64(0.05963419313571921), np.float64(0.0772643664305521)]
+26-11-11 14:22-INFO-Best test hr: 0.1808, ndcg: 0.0773 at round 1

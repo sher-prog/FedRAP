@@ -1,0 +1,238 @@
+2026-11-27 20:09:55 Shernices-Air-3 root[35251] INFO {'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'patience': 10, 'min_delta': 0.0001, 'batch_size': 2048, 'lr_network': 0.5, 'lr_args': 200.0, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.1, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'lamsweep', 'comment': 'lam0.0_seed0', 'on_server': False, 'vary_param': 'fixed', 'paper2_eps': 'nodp', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'lr_network_init': 0.5, 'lr_args_init': 200.0, 'num_users': 6035, 'num_items': 3430}
+2026-11-27 20:09:55 Shernices-Air-3 root[35251] INFO --------------- Round 1 starts ! ---------------
+2026-11-27 20:12:49 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 172.9307
+2026-11-27 20:12:49 Shernices-Air-3 root[35251] INFO [Epoch 1/100][Train] Loss = 0.3488, Sparsity = 0.0001
+2026-11-27 20:13:27 Shernices-Air-3 root[35251] INFO [Epoch 1/100][Val] HR@10 = 0.0583, NDCG@10 = 0.0058, Recall@10 = 0.0032
+2026-11-27 20:13:27 Shernices-Air-3 root[35251] INFO --------------- Round 2 starts ! ---------------
+2026-11-27 20:17:48 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 259.1313
+2026-11-27 20:17:48 Shernices-Air-3 root[35251] INFO [Epoch 2/100][Train] Loss = 0.2123, Sparsity = 0.0001
+2026-11-27 20:18:31 Shernices-Air-3 root[35251] INFO [Epoch 2/100][Val] HR@10 = 0.0601, NDCG@10 = 0.0062, Recall@10 = 0.0033
+2026-11-27 20:18:31 Shernices-Air-3 root[35251] INFO --------------- Round 3 starts ! ---------------
+2026-11-27 20:22:55 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 262.0294
+2026-11-27 20:22:55 Shernices-Air-3 root[35251] INFO [Epoch 3/100][Train] Loss = 0.1558, Sparsity = 0.0000
+2026-11-27 20:23:43 Shernices-Air-3 root[35251] INFO [Epoch 3/100][Val] HR@10 = 0.0645, NDCG@10 = 0.0066, Recall@10 = 0.0036
+2026-11-27 20:23:43 Shernices-Air-3 root[35251] INFO --------------- Round 4 starts ! ---------------
+2026-11-27 20:27:25 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 220.0067
+2026-11-27 20:27:25 Shernices-Air-3 root[35251] INFO [Epoch 4/100][Train] Loss = 0.1217, Sparsity = 0.0002
+2026-11-27 20:28:07 Shernices-Air-3 root[35251] INFO [Epoch 4/100][Val] HR@10 = 0.0704, NDCG@10 = 0.0072, Recall@10 = 0.0035
+2026-11-27 20:28:07 Shernices-Air-3 root[35251] INFO --------------- Round 5 starts ! ---------------
+2026-11-27 20:31:45 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 215.1798
+2026-11-27 20:31:45 Shernices-Air-3 root[35251] INFO [Epoch 5/100][Train] Loss = 0.0994, Sparsity = 0.0002
+2026-11-27 20:32:23 Shernices-Air-3 root[35251] INFO [Epoch 5/100][Val] HR@10 = 0.0766, NDCG@10 = 0.0080, Recall@10 = 0.0040
+2026-11-27 20:32:23 Shernices-Air-3 root[35251] INFO --------------- Round 6 starts ! ---------------
+2026-11-27 20:35:53 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.6211
+2026-11-27 20:35:53 Shernices-Air-3 root[35251] INFO [Epoch 6/100][Train] Loss = 0.0839, Sparsity = 0.0002
+2026-11-27 20:36:33 Shernices-Air-3 root[35251] INFO [Epoch 6/100][Val] HR@10 = 0.0815, NDCG@10 = 0.0086, Recall@10 = 0.0045
+2026-11-27 20:36:33 Shernices-Air-3 root[35251] INFO --------------- Round 7 starts ! ---------------
+2026-11-27 20:39:58 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.3944
+2026-11-27 20:39:58 Shernices-Air-3 root[35251] INFO [Epoch 7/100][Train] Loss = 0.0727, Sparsity = 0.0004
+2026-11-27 20:40:37 Shernices-Air-3 root[35251] INFO [Epoch 7/100][Val] HR@10 = 0.0863, NDCG@10 = 0.0093, Recall@10 = 0.0049
+2026-11-27 20:40:37 Shernices-Air-3 root[35251] INFO --------------- Round 8 starts ! ---------------
+2026-11-27 20:44:10 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 210.9832
+2026-11-27 20:44:10 Shernices-Air-3 root[35251] INFO [Epoch 8/100][Train] Loss = 0.0641, Sparsity = 0.0004
+2026-11-27 20:44:50 Shernices-Air-3 root[35251] INFO [Epoch 8/100][Val] HR@10 = 0.0920, NDCG@10 = 0.0105, Recall@10 = 0.0056
+2026-11-27 20:44:50 Shernices-Air-3 root[35251] INFO --------------- Round 9 starts ! ---------------
+2026-11-27 20:48:20 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.1173
+2026-11-27 20:48:20 Shernices-Air-3 root[35251] INFO [Epoch 9/100][Train] Loss = 0.0574, Sparsity = 0.0003
+2026-11-27 20:48:58 Shernices-Air-3 root[35251] INFO [Epoch 9/100][Val] HR@10 = 0.1032, NDCG@10 = 0.0119, Recall@10 = 0.0065
+2026-11-27 20:48:58 Shernices-Air-3 root[35251] INFO --------------- Round 10 starts ! ---------------
+2026-11-27 20:52:29 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 209.7633
+2026-11-27 20:52:29 Shernices-Air-3 root[35251] INFO [Epoch 10/100][Train] Loss = 0.0520, Sparsity = 0.0004
+2026-11-27 20:53:08 Shernices-Air-3 root[35251] INFO [Epoch 10/100][Val] HR@10 = 0.1170, NDCG@10 = 0.0136, Recall@10 = 0.0077
+2026-11-27 20:53:08 Shernices-Air-3 root[35251] INFO --------------- Round 11 starts ! ---------------
+2026-11-27 20:56:31 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 200.6226
+2026-11-27 20:56:31 Shernices-Air-3 root[35251] INFO [Epoch 11/100][Train] Loss = 0.0476, Sparsity = 0.0006
+2026-11-27 20:57:06 Shernices-Air-3 root[35251] INFO [Epoch 11/100][Val] HR@10 = 0.1292, NDCG@10 = 0.0153, Recall@10 = 0.0086
+2026-11-27 20:57:06 Shernices-Air-3 root[35251] INFO --------------- Round 12 starts ! ---------------
+2026-11-27 21:00:33 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 202.8597
+2026-11-27 21:00:33 Shernices-Air-3 root[35251] INFO [Epoch 12/100][Train] Loss = 0.0439, Sparsity = 0.0005
+2026-11-27 21:01:11 Shernices-Air-3 root[35251] INFO [Epoch 12/100][Val] HR@10 = 0.1408, NDCG@10 = 0.0174, Recall@10 = 0.0103
+2026-11-27 21:01:11 Shernices-Air-3 root[35251] INFO --------------- Round 13 starts ! ---------------
+2026-11-27 21:04:32 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 196.7692
+2026-11-27 21:04:32 Shernices-Air-3 root[35251] INFO [Epoch 13/100][Train] Loss = 0.0409, Sparsity = 0.0006
+2026-11-27 21:05:12 Shernices-Air-3 root[35251] INFO [Epoch 13/100][Val] HR@10 = 0.1599, NDCG@10 = 0.0203, Recall@10 = 0.0123
+2026-11-27 21:05:12 Shernices-Air-3 root[35251] INFO --------------- Round 14 starts ! ---------------
+2026-11-27 21:08:39 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.4457
+2026-11-27 21:08:39 Shernices-Air-3 root[35251] INFO [Epoch 14/100][Train] Loss = 0.0384, Sparsity = 0.0007
+2026-11-27 21:09:14 Shernices-Air-3 root[35251] INFO [Epoch 14/100][Val] HR@10 = 0.1763, NDCG@10 = 0.0233, Recall@10 = 0.0139
+2026-11-27 21:09:14 Shernices-Air-3 root[35251] INFO --------------- Round 15 starts ! ---------------
+2026-11-27 21:12:40 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.0501
+2026-11-27 21:12:40 Shernices-Air-3 root[35251] INFO [Epoch 15/100][Train] Loss = 0.0362, Sparsity = 0.0011
+2026-11-27 21:13:20 Shernices-Air-3 root[35251] INFO [Epoch 15/100][Val] HR@10 = 0.1960, NDCG@10 = 0.0266, Recall@10 = 0.0159
+2026-11-27 21:13:20 Shernices-Air-3 root[35251] INFO --------------- Round 16 starts ! ---------------
+2026-11-27 21:16:53 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 210.4622
+2026-11-27 21:16:53 Shernices-Air-3 root[35251] INFO [Epoch 16/100][Train] Loss = 0.0343, Sparsity = 0.0010
+2026-11-27 21:17:32 Shernices-Air-3 root[35251] INFO [Epoch 16/100][Val] HR@10 = 0.2177, NDCG@10 = 0.0298, Recall@10 = 0.0180
+2026-11-27 21:17:32 Shernices-Air-3 root[35251] INFO --------------- Round 17 starts ! ---------------
+2026-11-27 21:21:02 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.7544
+2026-11-27 21:21:02 Shernices-Air-3 root[35251] INFO [Epoch 17/100][Train] Loss = 0.0327, Sparsity = 0.0010
+2026-11-27 21:21:41 Shernices-Air-3 root[35251] INFO [Epoch 17/100][Val] HR@10 = 0.2384, NDCG@10 = 0.0335, Recall@10 = 0.0206
+2026-11-27 21:21:41 Shernices-Air-3 root[35251] INFO --------------- Round 18 starts ! ---------------
+2026-11-27 21:25:19 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 215.8296
+2026-11-27 21:25:19 Shernices-Air-3 root[35251] INFO [Epoch 18/100][Train] Loss = 0.0313, Sparsity = 0.0012
+2026-11-27 21:26:00 Shernices-Air-3 root[35251] INFO [Epoch 18/100][Val] HR@10 = 0.2585, NDCG@10 = 0.0376, Recall@10 = 0.0231
+2026-11-27 21:26:00 Shernices-Air-3 root[35251] INFO --------------- Round 19 starts ! ---------------
+2026-11-27 21:29:25 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.0810
+2026-11-27 21:29:26 Shernices-Air-3 root[35251] INFO [Epoch 19/100][Train] Loss = 0.0301, Sparsity = 0.0013
+2026-11-27 21:30:07 Shernices-Air-3 root[35251] INFO [Epoch 19/100][Val] HR@10 = 0.2726, NDCG@10 = 0.0414, Recall@10 = 0.0258
+2026-11-27 21:30:07 Shernices-Air-3 root[35251] INFO --------------- Round 20 starts ! ---------------
+2026-11-27 21:33:31 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 202.0034
+2026-11-27 21:33:31 Shernices-Air-3 root[35251] INFO [Epoch 20/100][Train] Loss = 0.0291, Sparsity = 0.0015
+2026-11-27 21:34:09 Shernices-Air-3 root[35251] INFO [Epoch 20/100][Val] HR@10 = 0.2940, NDCG@10 = 0.0453, Recall@10 = 0.0281
+2026-11-27 21:34:09 Shernices-Air-3 root[35251] INFO --------------- Round 21 starts ! ---------------
+2026-11-27 21:37:35 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.4887
+2026-11-27 21:37:35 Shernices-Air-3 root[35251] INFO [Epoch 21/100][Train] Loss = 0.0281, Sparsity = 0.0018
+2026-11-27 21:38:13 Shernices-Air-3 root[35251] INFO [Epoch 21/100][Val] HR@10 = 0.3123, NDCG@10 = 0.0484, Recall@10 = 0.0307
+2026-11-27 21:38:13 Shernices-Air-3 root[35251] INFO --------------- Round 22 starts ! ---------------
+2026-11-27 21:41:31 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 195.3139
+2026-11-27 21:41:31 Shernices-Air-3 root[35251] INFO [Epoch 22/100][Train] Loss = 0.0273, Sparsity = 0.0019
+2026-11-27 21:42:09 Shernices-Air-3 root[35251] INFO [Epoch 22/100][Val] HR@10 = 0.3259, NDCG@10 = 0.0513, Recall@10 = 0.0321
+2026-11-27 21:42:09 Shernices-Air-3 root[35251] INFO --------------- Round 23 starts ! ---------------
+2026-11-27 21:45:39 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 208.6818
+2026-11-27 21:45:39 Shernices-Air-3 root[35251] INFO [Epoch 23/100][Train] Loss = 0.0266, Sparsity = 0.0020
+2026-11-27 21:46:18 Shernices-Air-3 root[35251] INFO [Epoch 23/100][Val] HR@10 = 0.3503, NDCG@10 = 0.0557, Recall@10 = 0.0349
+2026-11-27 21:46:18 Shernices-Air-3 root[35251] INFO --------------- Round 24 starts ! ---------------
+2026-11-27 21:49:45 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.7597
+2026-11-27 21:49:45 Shernices-Air-3 root[35251] INFO [Epoch 24/100][Train] Loss = 0.0259, Sparsity = 0.0025
+2026-11-27 21:50:18 Shernices-Air-3 root[35251] INFO [Epoch 24/100][Val] HR@10 = 0.3647, NDCG@10 = 0.0584, Recall@10 = 0.0369
+2026-11-27 21:50:18 Shernices-Air-3 root[35251] INFO --------------- Round 25 starts ! ---------------
+2026-11-27 21:53:45 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.2343
+2026-11-27 21:53:45 Shernices-Air-3 root[35251] INFO [Epoch 25/100][Train] Loss = 0.0254, Sparsity = 0.0027
+2026-11-27 21:54:30 Shernices-Air-3 root[35251] INFO [Epoch 25/100][Val] HR@10 = 0.3781, NDCG@10 = 0.0611, Recall@10 = 0.0385
+2026-11-27 21:54:30 Shernices-Air-3 root[35251] INFO --------------- Round 26 starts ! ---------------
+2026-11-27 21:57:50 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 197.3885
+2026-11-27 21:57:50 Shernices-Air-3 root[35251] INFO [Epoch 26/100][Train] Loss = 0.0249, Sparsity = 0.0027
+2026-11-27 21:58:32 Shernices-Air-3 root[35251] INFO [Epoch 26/100][Val] HR@10 = 0.3876, NDCG@10 = 0.0631, Recall@10 = 0.0401
+2026-11-27 21:58:32 Shernices-Air-3 root[35251] INFO --------------- Round 27 starts ! ---------------
+2026-11-27 22:02:04 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 208.9025
+2026-11-27 22:02:05 Shernices-Air-3 root[35251] INFO [Epoch 27/100][Train] Loss = 0.0244, Sparsity = 0.0030
+2026-11-27 22:02:47 Shernices-Air-3 root[35251] INFO [Epoch 27/100][Val] HR@10 = 0.3957, NDCG@10 = 0.0644, Recall@10 = 0.0413
+2026-11-27 22:02:47 Shernices-Air-3 root[35251] INFO --------------- Round 28 starts ! ---------------
+2026-11-27 22:06:14 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.3598
+2026-11-27 22:06:14 Shernices-Air-3 root[35251] INFO [Epoch 28/100][Train] Loss = 0.0240, Sparsity = 0.0033
+2026-11-27 22:06:50 Shernices-Air-3 root[35251] INFO [Epoch 28/100][Val] HR@10 = 0.4086, NDCG@10 = 0.0664, Recall@10 = 0.0426
+2026-11-27 22:06:50 Shernices-Air-3 root[35251] INFO --------------- Round 29 starts ! ---------------
+2026-11-27 22:10:19 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.6133
+2026-11-27 22:10:19 Shernices-Air-3 root[35251] INFO [Epoch 29/100][Train] Loss = 0.0236, Sparsity = 0.0039
+2026-11-27 22:10:54 Shernices-Air-3 root[35251] INFO [Epoch 29/100][Val] HR@10 = 0.4146, NDCG@10 = 0.0682, Recall@10 = 0.0439
+2026-11-27 22:10:55 Shernices-Air-3 root[35251] INFO --------------- Round 30 starts ! ---------------
+2026-11-27 22:14:19 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 202.4072
+2026-11-27 22:14:19 Shernices-Air-3 root[35251] INFO [Epoch 30/100][Train] Loss = 0.0233, Sparsity = 0.0036
+2026-11-27 22:14:57 Shernices-Air-3 root[35251] INFO [Epoch 30/100][Val] HR@10 = 0.4239, NDCG@10 = 0.0697, Recall@10 = 0.0450
+2026-11-27 22:14:57 Shernices-Air-3 root[35251] INFO --------------- Round 31 starts ! ---------------
+2026-11-27 22:18:29 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 209.5862
+2026-11-27 22:18:29 Shernices-Air-3 root[35251] INFO [Epoch 31/100][Train] Loss = 0.0230, Sparsity = 0.0045
+2026-11-27 22:19:09 Shernices-Air-3 root[35251] INFO [Epoch 31/100][Val] HR@10 = 0.4293, NDCG@10 = 0.0706, Recall@10 = 0.0461
+2026-11-27 22:19:09 Shernices-Air-3 root[35251] INFO --------------- Round 32 starts ! ---------------
+2026-11-27 22:22:37 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.7572
+2026-11-27 22:22:38 Shernices-Air-3 root[35251] INFO [Epoch 32/100][Train] Loss = 0.0227, Sparsity = 0.0046
+2026-11-27 22:23:16 Shernices-Air-3 root[35251] INFO [Epoch 32/100][Val] HR@10 = 0.4330, NDCG@10 = 0.0709, Recall@10 = 0.0469
+2026-11-27 22:23:16 Shernices-Air-3 root[35251] INFO --------------- Round 33 starts ! ---------------
+2026-11-27 22:26:44 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.1277
+2026-11-27 22:26:44 Shernices-Air-3 root[35251] INFO [Epoch 33/100][Train] Loss = 0.0224, Sparsity = 0.0054
+2026-11-27 22:27:21 Shernices-Air-3 root[35251] INFO [Epoch 33/100][Val] HR@10 = 0.4386, NDCG@10 = 0.0719, Recall@10 = 0.0473
+2026-11-27 22:27:21 Shernices-Air-3 root[35251] INFO --------------- Round 34 starts ! ---------------
+2026-11-27 22:30:40 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 196.4502
+2026-11-27 22:30:40 Shernices-Air-3 root[35251] INFO [Epoch 34/100][Train] Loss = 0.0222, Sparsity = 0.0054
+2026-11-27 22:31:17 Shernices-Air-3 root[35251] INFO [Epoch 34/100][Val] HR@10 = 0.4394, NDCG@10 = 0.0723, Recall@10 = 0.0476
+2026-11-27 22:31:17 Shernices-Air-3 root[35251] INFO --------------- Round 35 starts ! ---------------
+2026-11-27 22:34:42 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 202.6965
+2026-11-27 22:34:42 Shernices-Air-3 root[35251] INFO [Epoch 35/100][Train] Loss = 0.0220, Sparsity = 0.0060
+2026-11-27 22:35:18 Shernices-Air-3 root[35251] INFO [Epoch 35/100][Val] HR@10 = 0.4413, NDCG@10 = 0.0728, Recall@10 = 0.0478
+2026-11-27 22:35:18 Shernices-Air-3 root[35251] INFO --------------- Round 36 starts ! ---------------
+2026-11-27 22:38:42 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 199.2013
+2026-11-27 22:38:42 Shernices-Air-3 root[35251] INFO [Epoch 36/100][Train] Loss = 0.0218, Sparsity = 0.0060
+2026-11-27 22:39:19 Shernices-Air-3 root[35251] INFO [Epoch 36/100][Val] HR@10 = 0.4388, NDCG@10 = 0.0735, Recall@10 = 0.0482
+2026-11-27 22:39:19 Shernices-Air-3 root[35251] INFO --------------- Round 37 starts ! ---------------
+2026-11-27 22:42:44 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.0996
+2026-11-27 22:42:44 Shernices-Air-3 root[35251] INFO [Epoch 37/100][Train] Loss = 0.0216, Sparsity = 0.0068
+2026-11-27 22:43:26 Shernices-Air-3 root[35251] INFO [Epoch 37/100][Val] HR@10 = 0.4426, NDCG@10 = 0.0747, Recall@10 = 0.0486
+2026-11-27 22:43:27 Shernices-Air-3 root[35251] INFO --------------- Round 38 starts ! ---------------
+2026-11-27 22:46:54 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.7840
+2026-11-27 22:46:54 Shernices-Air-3 root[35251] INFO [Epoch 38/100][Train] Loss = 0.0214, Sparsity = 0.0071
+2026-11-27 22:47:34 Shernices-Air-3 root[35251] INFO [Epoch 38/100][Val] HR@10 = 0.4461, NDCG@10 = 0.0750, Recall@10 = 0.0494
+2026-11-27 22:47:34 Shernices-Air-3 root[35251] INFO --------------- Round 39 starts ! ---------------
+2026-11-27 22:51:03 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.7666
+2026-11-27 22:51:03 Shernices-Air-3 root[35251] INFO [Epoch 39/100][Train] Loss = 0.0213, Sparsity = 0.0075
+2026-11-27 22:51:40 Shernices-Air-3 root[35251] INFO [Epoch 39/100][Val] HR@10 = 0.4474, NDCG@10 = 0.0753, Recall@10 = 0.0494
+2026-11-27 22:51:40 Shernices-Air-3 root[35251] INFO --------------- Round 40 starts ! ---------------
+2026-11-27 22:55:09 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 206.1109
+2026-11-27 22:55:09 Shernices-Air-3 root[35251] INFO [Epoch 40/100][Train] Loss = 0.0212, Sparsity = 0.0077
+2026-11-27 22:55:45 Shernices-Air-3 root[35251] INFO [Epoch 40/100][Val] HR@10 = 0.4409, NDCG@10 = 0.0750, Recall@10 = 0.0492
+2026-11-27 22:55:45 Shernices-Air-3 root[35251] INFO --------------- Round 41 starts ! ---------------
+2026-11-27 22:59:10 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.0590
+2026-11-27 22:59:10 Shernices-Air-3 root[35251] INFO [Epoch 41/100][Train] Loss = 0.0210, Sparsity = 0.0081
+2026-11-27 22:59:47 Shernices-Air-3 root[35251] INFO [Epoch 41/100][Val] HR@10 = 0.4413, NDCG@10 = 0.0753, Recall@10 = 0.0492
+2026-11-27 22:59:47 Shernices-Air-3 root[35251] INFO --------------- Round 42 starts ! ---------------
+2026-11-27 23:03:14 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.4020
+2026-11-27 23:03:14 Shernices-Air-3 root[35251] INFO [Epoch 42/100][Train] Loss = 0.0209, Sparsity = 0.0084
+2026-11-27 23:03:52 Shernices-Air-3 root[35251] INFO [Epoch 42/100][Val] HR@10 = 0.4408, NDCG@10 = 0.0745, Recall@10 = 0.0490
+2026-11-27 23:03:52 Shernices-Air-3 root[35251] INFO --------------- Round 43 starts ! ---------------
+2026-11-27 23:07:23 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 208.5329
+2026-11-27 23:07:23 Shernices-Air-3 root[35251] INFO [Epoch 43/100][Train] Loss = 0.0208, Sparsity = 0.0088
+2026-11-27 23:08:00 Shernices-Air-3 root[35251] INFO [Epoch 43/100][Val] HR@10 = 0.4424, NDCG@10 = 0.0744, Recall@10 = 0.0491
+2026-11-27 23:08:00 Shernices-Air-3 root[35251] INFO --------------- Round 44 starts ! ---------------
+2026-11-27 23:11:27 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.0637
+2026-11-27 23:11:27 Shernices-Air-3 root[35251] INFO [Epoch 44/100][Train] Loss = 0.0207, Sparsity = 0.0092
+2026-11-27 23:12:05 Shernices-Air-3 root[35251] INFO [Epoch 44/100][Val] HR@10 = 0.4428, NDCG@10 = 0.0744, Recall@10 = 0.0493
+2026-11-27 23:12:05 Shernices-Air-3 root[35251] INFO --------------- Round 45 starts ! ---------------
+2026-11-27 23:15:34 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 207.7249
+2026-11-27 23:15:34 Shernices-Air-3 root[35251] INFO [Epoch 45/100][Train] Loss = 0.0206, Sparsity = 0.0100
+2026-11-27 23:16:10 Shernices-Air-3 root[35251] INFO [Epoch 45/100][Val] HR@10 = 0.4444, NDCG@10 = 0.0749, Recall@10 = 0.0494
+2026-11-27 23:16:10 Shernices-Air-3 root[35251] INFO --------------- Round 46 starts ! ---------------
+2026-11-27 23:19:36 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.0130
+2026-11-27 23:19:36 Shernices-Air-3 root[35251] INFO [Epoch 46/100][Train] Loss = 0.0205, Sparsity = 0.0101
+2026-11-27 23:20:10 Shernices-Air-3 root[35251] INFO [Epoch 46/100][Val] HR@10 = 0.4482, NDCG@10 = 0.0749, Recall@10 = 0.0495
+2026-11-27 23:20:10 Shernices-Air-3 root[35251] INFO --------------- Round 47 starts ! ---------------
+2026-11-27 23:23:35 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 200.5270
+2026-11-27 23:23:35 Shernices-Air-3 root[35251] INFO [Epoch 47/100][Train] Loss = 0.0205, Sparsity = 0.0110
+2026-11-27 23:24:16 Shernices-Air-3 root[35251] INFO [Epoch 47/100][Val] HR@10 = 0.4476, NDCG@10 = 0.0746, Recall@10 = 0.0493
+2026-11-27 23:24:16 Shernices-Air-3 root[35251] INFO --------------- Round 48 starts ! ---------------
+2026-11-27 23:27:44 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 205.9011
+2026-11-27 23:27:44 Shernices-Air-3 root[35251] INFO [Epoch 48/100][Train] Loss = 0.0204, Sparsity = 0.0119
+2026-11-27 23:28:23 Shernices-Air-3 root[35251] INFO [Epoch 48/100][Val] HR@10 = 0.4452, NDCG@10 = 0.0742, Recall@10 = 0.0489
+2026-11-27 23:28:23 Shernices-Air-3 root[35251] INFO --------------- Round 49 starts ! ---------------
+2026-11-27 23:31:58 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 211.8746
+2026-11-27 23:31:58 Shernices-Air-3 root[35251] INFO [Epoch 49/100][Train] Loss = 0.0203, Sparsity = 0.0117
+2026-11-27 23:32:35 Shernices-Air-3 root[35251] INFO [Epoch 49/100][Val] HR@10 = 0.4481, NDCG@10 = 0.0748, Recall@10 = 0.0492
+2026-11-27 23:32:35 Shernices-Air-3 root[35251] INFO --------------- Round 50 starts ! ---------------
+2026-11-27 23:36:07 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 209.5308
+2026-11-27 23:36:07 Shernices-Air-3 root[35251] INFO [Epoch 50/100][Train] Loss = 0.0203, Sparsity = 0.0116
+2026-11-27 23:36:47 Shernices-Air-3 root[35251] INFO [Epoch 50/100][Val] HR@10 = 0.4429, NDCG@10 = 0.0744, Recall@10 = 0.0489
+2026-11-27 23:36:47 Shernices-Air-3 root[35251] INFO --------------- Round 51 starts ! ---------------
+2026-11-27 23:40:10 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 200.6205
+2026-11-27 23:40:10 Shernices-Air-3 root[35251] INFO [Epoch 51/100][Train] Loss = 0.0202, Sparsity = 0.0124
+2026-11-27 23:40:46 Shernices-Air-3 root[35251] INFO [Epoch 51/100][Val] HR@10 = 0.4421, NDCG@10 = 0.0737, Recall@10 = 0.0488
+2026-11-27 23:40:46 Shernices-Air-3 root[35251] INFO --------------- Round 52 starts ! ---------------
+2026-11-27 23:44:13 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 204.8800
+2026-11-27 23:44:13 Shernices-Air-3 root[35251] INFO [Epoch 52/100][Train] Loss = 0.0201, Sparsity = 0.0123
+2026-11-27 23:44:54 Shernices-Air-3 root[35251] INFO [Epoch 52/100][Val] HR@10 = 0.4398, NDCG@10 = 0.0737, Recall@10 = 0.0486
+2026-11-27 23:44:54 Shernices-Air-3 root[35251] INFO --------------- Round 53 starts ! ---------------
+2026-11-27 23:48:17 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 197.8813
+2026-11-27 23:48:17 Shernices-Air-3 root[35251] INFO [Epoch 53/100][Train] Loss = 0.0201, Sparsity = 0.0131
+2026-11-27 23:48:54 Shernices-Air-3 root[35251] INFO [Epoch 53/100][Val] HR@10 = 0.4389, NDCG@10 = 0.0739, Recall@10 = 0.0484
+2026-11-27 23:48:54 Shernices-Air-3 root[35251] INFO --------------- Round 54 starts ! ---------------
+2026-11-27 23:52:17 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 200.2592
+2026-11-27 23:52:17 Shernices-Air-3 root[35251] INFO [Epoch 54/100][Train] Loss = 0.0201, Sparsity = 0.0138
+2026-11-27 23:52:54 Shernices-Air-3 root[35251] INFO [Epoch 54/100][Val] HR@10 = 0.4350, NDCG@10 = 0.0735, Recall@10 = 0.0480
+2026-11-27 23:52:54 Shernices-Air-3 root[35251] INFO --------------- Round 55 starts ! ---------------
+2026-11-27 23:56:20 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 203.4590
+2026-11-27 23:56:20 Shernices-Air-3 root[35251] INFO [Epoch 55/100][Train] Loss = 0.0200, Sparsity = 0.0137
+2026-11-27 23:57:00 Shernices-Air-3 root[35251] INFO [Epoch 55/100][Val] HR@10 = 0.4383, NDCG@10 = 0.0734, Recall@10 = 0.0480
+2026-11-27 23:57:00 Shernices-Air-3 root[35251] INFO --------------- Round 56 starts ! ---------------
+2026-11-28 00:00:30 Shernices-Air-3 root[35251] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 207.2635
+2026-11-28 00:00:30 Shernices-Air-3 root[35251] INFO [Epoch 56/100][Train] Loss = 0.0200, Sparsity = 0.0143
+2026-11-28 00:01:04 Shernices-Air-3 root[35251] INFO [Epoch 56/100][Val] HR@10 = 0.4356, NDCG@10 = 0.0726, Recall@10 = 0.0475
+2026-11-28 00:01:05 Shernices-Air-3 root[35251] INFO [EarlyStop] no val Recall@10 gain for 10 rounds; best 0.0495 at round 46; stopping at round 56
+2026-11-28 00:01:39 Shernices-Air-3 root[35251] INFO [FINAL][Test] HR@10 = 0.4573, NDCG@10 = 0.0810, Recall@10 = 0.0504
+FedRAP(
+  (item_personality): Embedding(3430, 32)
+  (item_commonality): Embedding(3430, 32)
+  (affine_output): Linear(in_features=32, out_features=1, bias=True)
+  (logistic): Sigmoid()
+)
+Traceback (most recent call last):
+  File "/Users/shernicechetty/FedRAP/train.py", line 238, in <module>
+    os.replace(tmp_path, export_path)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'saved/ml1m/FedRAP/nodp/FedRAP-seed0.pkl.tmp' -> 'saved/ml1m/FedRAP/nodp/FedRAP-seed0.pkl'

@@ -1,0 +1,431 @@
+2026-11-26 20:06:01 Shernices-MacBook-Air-3.local root[14426] INFO {'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 0.5, 'lr_args': 200.0, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.1, 'mu': 0.1, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'paper2_nodp', 'comment': 'pilot100_lam0.1', 'on_server': False, 'vary_param': 'tanh', 'paper2_eps': 'nodp', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'num_users': 6035, 'num_items': 3430}
+2026-11-26 20:06:01 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 1 starts ! ---------------
+2026-11-26 20:07:46 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 104.0314
+2026-11-26 20:07:46 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 1/100][Train] Loss = 0.1425, Sparsity = 0.0001
+2026-11-26 20:07:58 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 1/100][Val] HR@10 = 0.0580, NDCG@10 = 0.0057, Recall@10 = 0.0032
+2026-11-26 20:07:58 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 2 starts ! ---------------
+2026-11-26 20:10:05 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 125.4000
+2026-11-26 20:10:05 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 2/100][Train] Loss = 0.0451, Sparsity = 0.0002
+2026-11-26 20:10:20 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 2/100][Val] HR@10 = 0.0587, NDCG@10 = 0.0061, Recall@10 = 0.0031
+2026-11-26 20:10:20 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 3 starts ! ---------------
+2026-11-26 20:12:35 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 134.3505
+2026-11-26 20:12:35 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 3/100][Train] Loss = -0.0336, Sparsity = 0.0002
+2026-11-26 20:12:52 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 3/100][Val] HR@10 = 0.0606, NDCG@10 = 0.0062, Recall@10 = 0.0032
+2026-11-26 20:12:52 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 4 starts ! ---------------
+2026-11-26 20:15:13 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 137.0054
+2026-11-26 20:15:13 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 4/100][Train] Loss = -0.4375, Sparsity = 0.0001
+2026-11-26 20:15:28 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 4/100][Val] HR@10 = 0.0650, NDCG@10 = 0.0067, Recall@10 = 0.0032
+2026-11-26 20:15:28 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 5 starts ! ---------------
+2026-11-26 20:17:43 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 133.1290
+2026-11-26 20:17:43 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 5/100][Train] Loss = -3.2215, Sparsity = 0.0002
+2026-11-26 20:17:59 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 5/100][Val] HR@10 = 0.0658, NDCG@10 = 0.0069, Recall@10 = 0.0031
+2026-11-26 20:17:59 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 6 starts ! ---------------
+2026-11-26 20:20:17 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 137.1222
+2026-11-26 20:20:17 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 6/100][Train] Loss = -21.9111, Sparsity = 0.0002
+2026-11-26 20:20:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 6/100][Val] HR@10 = 0.0615, NDCG@10 = 0.0064, Recall@10 = 0.0029
+2026-11-26 20:20:32 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 7 starts ! ---------------
+2026-11-26 20:22:36 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 122.6479
+2026-11-26 20:22:36 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 7/100][Train] Loss = -140.1345, Sparsity = 0.0003
+2026-11-26 20:22:53 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 7/100][Val] HR@10 = 0.0592, NDCG@10 = 0.0064, Recall@10 = 0.0029
+2026-11-26 20:22:53 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 8 starts ! ---------------
+2026-11-26 20:25:09 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 135.2487
+2026-11-26 20:25:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 8/100][Train] Loss = -842.3977, Sparsity = 0.0002
+2026-11-26 20:25:27 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 8/100][Val] HR@10 = 0.0592, NDCG@10 = 0.0067, Recall@10 = 0.0029
+2026-11-26 20:25:27 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 9 starts ! ---------------
+2026-11-26 20:27:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 124.1933
+2026-11-26 20:27:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 9/100][Train] Loss = -4762.3923, Sparsity = 0.0003
+2026-11-26 20:27:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 9/100][Val] HR@10 = 0.0645, NDCG@10 = 0.0079, Recall@10 = 0.0034
+2026-11-26 20:27:47 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 10 starts ! ---------------
+2026-11-26 20:29:56 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 127.3740
+2026-11-26 20:29:56 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 10/100][Train] Loss = -25357.3785, Sparsity = 0.0005
+2026-11-26 20:30:11 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 10/100][Val] HR@10 = 0.0721, NDCG@10 = 0.0094, Recall@10 = 0.0041
+2026-11-26 20:30:11 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 11 starts ! ---------------
+2026-11-26 20:32:12 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 119.6274
+2026-11-26 20:32:12 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 11/100][Train] Loss = -127392.0027, Sparsity = 0.0008
+2026-11-26 20:32:30 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 11/100][Val] HR@10 = 0.0795, NDCG@10 = 0.0108, Recall@10 = 0.0045
+2026-11-26 20:32:30 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 12 starts ! ---------------
+2026-11-26 20:34:30 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 118.6581
+2026-11-26 20:34:30 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 12/100][Train] Loss = -605022.2420, Sparsity = 0.0006
+2026-11-26 20:34:43 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 12/100][Val] HR@10 = 0.0843, NDCG@10 = 0.0115, Recall@10 = 0.0048
+2026-11-26 20:34:43 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 13 starts ! ---------------
+2026-11-26 20:36:36 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 111.0137
+2026-11-26 20:36:36 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 13/100][Train] Loss = -2721619.3339, Sparsity = 0.0007
+2026-11-26 20:36:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 13/100][Val] HR@10 = 0.0921, NDCG@10 = 0.0130, Recall@10 = 0.0059
+2026-11-26 20:36:50 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 14 starts ! ---------------
+2026-11-26 20:38:49 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.7070
+2026-11-26 20:38:49 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 14/100][Train] Loss = -11618008.6654, Sparsity = 0.0006
+2026-11-26 20:39:04 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 14/100][Val] HR@10 = 0.1016, NDCG@10 = 0.0143, Recall@10 = 0.0069
+2026-11-26 20:39:04 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 15 starts ! ---------------
+2026-11-26 20:41:15 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 129.3321
+2026-11-26 20:41:15 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 15/100][Train] Loss = -47150348.8972, Sparsity = 0.0008
+2026-11-26 20:41:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 15/100][Val] HR@10 = 0.1127, NDCG@10 = 0.0156, Recall@10 = 0.0081
+2026-11-26 20:41:32 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 16 starts ! ---------------
+2026-11-26 20:43:40 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 126.6358
+2026-11-26 20:43:40 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 16/100][Train] Loss = -182248546.1003, Sparsity = 0.0010
+2026-11-26 20:43:58 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 16/100][Val] HR@10 = 0.1198, NDCG@10 = 0.0168, Recall@10 = 0.0089
+2026-11-26 20:43:58 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 17 starts ! ---------------
+2026-11-26 20:46:05 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 125.0721
+2026-11-26 20:46:05 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 17/100][Train] Loss = -672081695.6691, Sparsity = 0.0008
+2026-11-26 20:46:25 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 17/100][Val] HR@10 = 0.1241, NDCG@10 = 0.0175, Recall@10 = 0.0093
+2026-11-26 20:46:25 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 18 starts ! ---------------
+2026-11-26 20:48:30 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 122.7681
+2026-11-26 20:48:30 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 18/100][Train] Loss = -2368575950.9732, Sparsity = 0.0010
+2026-11-26 20:48:43 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 18/100][Val] HR@10 = 0.1304, NDCG@10 = 0.0181, Recall@10 = 0.0097
+2026-11-26 20:48:43 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 19 starts ! ---------------
+2026-11-26 20:50:47 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 123.1073
+2026-11-26 20:50:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 19/100][Train] Loss = -7990316978.5980, Sparsity = 0.0013
+2026-11-26 20:51:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 19/100][Val] HR@10 = 0.1352, NDCG@10 = 0.0187, Recall@10 = 0.0101
+2026-11-26 20:51:01 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 20 starts ! ---------------
+2026-11-26 20:53:06 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 124.4985
+2026-11-26 20:53:06 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 20/100][Train] Loss = -25842377582.6474, Sparsity = 0.0011
+2026-11-26 20:53:23 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 20/100][Val] HR@10 = 0.1435, NDCG@10 = 0.0195, Recall@10 = 0.0107
+2026-11-26 20:53:23 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 21 starts ! ---------------
+2026-11-26 20:55:33 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 129.1152
+2026-11-26 20:55:33 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 21/100][Train] Loss = -80250870271.1355, Sparsity = 0.0013
+2026-11-26 20:55:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 21/100][Val] HR@10 = 0.1475, NDCG@10 = 0.0200, Recall@10 = 0.0111
+2026-11-26 20:55:47 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 22 starts ! ---------------
+2026-11-26 20:57:55 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 126.8009
+2026-11-26 20:57:55 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 22/100][Train] Loss = -239634953328.9926, Sparsity = 0.0015
+2026-11-26 20:58:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 22/100][Val] HR@10 = 0.1529, NDCG@10 = 0.0206, Recall@10 = 0.0114
+2026-11-26 20:58:09 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 23 starts ! ---------------
+2026-11-26 21:00:15 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 124.4227
+2026-11-26 21:00:15 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 23/100][Train] Loss = -689042186781.2706, Sparsity = 0.0015
+2026-11-26 21:00:31 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 23/100][Val] HR@10 = 0.1591, NDCG@10 = 0.0216, Recall@10 = 0.0120
+2026-11-26 21:00:31 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 24 starts ! ---------------
+2026-11-26 21:02:33 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 121.3541
+2026-11-26 21:02:33 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 24/100][Train] Loss = -1910412890488.2317, Sparsity = 0.0018
+2026-11-26 21:02:55 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 24/100][Val] HR@10 = 0.1667, NDCG@10 = 0.0223, Recall@10 = 0.0126
+2026-11-26 21:02:55 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 25 starts ! ---------------
+2026-11-26 21:04:54 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.8625
+2026-11-26 21:04:54 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 25/100][Train] Loss = -5114038761289.5020, Sparsity = 0.0019
+2026-11-26 21:05:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 25/100][Val] HR@10 = 0.1765, NDCG@10 = 0.0235, Recall@10 = 0.0131
+2026-11-26 21:05:09 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 26 starts ! ---------------
+2026-11-26 21:07:09 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 118.2887
+2026-11-26 21:07:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 26/100][Train] Loss = -13234432659024.4297, Sparsity = 0.0019
+2026-11-26 21:07:27 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 26/100][Val] HR@10 = 0.1856, NDCG@10 = 0.0243, Recall@10 = 0.0133
+2026-11-26 21:07:27 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 27 starts ! ---------------
+2026-11-26 21:09:29 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 121.0439
+2026-11-26 21:09:29 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 27/100][Train] Loss = -33149777973215.1055, Sparsity = 0.0021
+2026-11-26 21:09:45 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 27/100][Val] HR@10 = 0.1856, NDCG@10 = 0.0244, Recall@10 = 0.0134
+2026-11-26 21:09:45 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 28 starts ! ---------------
+2026-11-26 21:11:43 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.0901
+2026-11-26 21:11:43 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 28/100][Train] Loss = -80463733225692.1094, Sparsity = 0.0021
+2026-11-26 21:11:59 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 28/100][Val] HR@10 = 0.1886, NDCG@10 = 0.0248, Recall@10 = 0.0134
+2026-11-26 21:11:59 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 29 starts ! ---------------
+2026-11-26 21:14:01 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 119.1056
+2026-11-26 21:14:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 29/100][Train] Loss = -189476656518232.2500, Sparsity = 0.0023
+2026-11-26 21:14:16 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 29/100][Val] HR@10 = 0.1886, NDCG@10 = 0.0247, Recall@10 = 0.0133
+2026-11-26 21:14:16 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 30 starts ! ---------------
+2026-11-26 21:16:20 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 123.0342
+2026-11-26 21:16:20 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 30/100][Train] Loss = -433332212389833.1250, Sparsity = 0.0025
+2026-11-26 21:16:34 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 30/100][Val] HR@10 = 0.1854, NDCG@10 = 0.0246, Recall@10 = 0.0133
+2026-11-26 21:16:34 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 31 starts ! ---------------
+2026-11-26 21:18:37 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.7512
+2026-11-26 21:18:37 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 31/100][Train] Loss = -963501410212916.7500, Sparsity = 0.0026
+2026-11-26 21:18:52 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 31/100][Val] HR@10 = 0.1891, NDCG@10 = 0.0249, Recall@10 = 0.0136
+2026-11-26 21:18:52 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 32 starts ! ---------------
+2026-11-26 21:20:50 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 115.6869
+2026-11-26 21:20:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 32/100][Train] Loss = -2084919994153837.2500, Sparsity = 0.0025
+2026-11-26 21:21:04 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 32/100][Val] HR@10 = 0.1925, NDCG@10 = 0.0252, Recall@10 = 0.0140
+2026-11-26 21:21:04 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 33 starts ! ---------------
+2026-11-26 21:23:07 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 122.0685
+2026-11-26 21:23:07 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 33/100][Train] Loss = -4394965404459535.5000, Sparsity = 0.0027
+2026-11-26 21:23:24 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 33/100][Val] HR@10 = 0.1934, NDCG@10 = 0.0254, Recall@10 = 0.0141
+2026-11-26 21:23:24 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 34 starts ! ---------------
+2026-11-26 21:25:35 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 129.3293
+2026-11-26 21:25:35 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 34/100][Train] Loss = -9033544588164244.0000, Sparsity = 0.0029
+2026-11-26 21:25:51 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 34/100][Val] HR@10 = 0.1997, NDCG@10 = 0.0261, Recall@10 = 0.0146
+2026-11-26 21:25:51 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 35 starts ! ---------------
+2026-11-26 21:27:53 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.7022
+2026-11-26 21:27:53 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 35/100][Train] Loss = -18121332066349308.0000, Sparsity = 0.0029
+2026-11-26 21:28:10 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 35/100][Val] HR@10 = 0.2007, NDCG@10 = 0.0262, Recall@10 = 0.0147
+2026-11-26 21:28:10 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 36 starts ! ---------------
+2026-11-26 21:30:13 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.3505
+2026-11-26 21:30:13 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 36/100][Train] Loss = -35508245806358524.0000, Sparsity = 0.0032
+2026-11-26 21:30:33 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 36/100][Val] HR@10 = 0.1995, NDCG@10 = 0.0261, Recall@10 = 0.0147
+2026-11-26 21:30:33 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 37 starts ! ---------------
+2026-11-26 21:32:36 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 121.7094
+2026-11-26 21:32:36 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 37/100][Train] Loss = -68020415698011528.0000, Sparsity = 0.0030
+2026-11-26 21:32:52 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 37/100][Val] HR@10 = 0.2025, NDCG@10 = 0.0264, Recall@10 = 0.0149
+2026-11-26 21:32:52 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 38 starts ! ---------------
+2026-11-26 21:34:58 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 125.2566
+2026-11-26 21:34:58 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 38/100][Train] Loss = -127488382816098528.0000, Sparsity = 0.0032
+2026-11-26 21:35:12 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 38/100][Val] HR@10 = 0.2023, NDCG@10 = 0.0262, Recall@10 = 0.0147
+2026-11-26 21:35:12 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 39 starts ! ---------------
+2026-11-26 21:37:16 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 123.3100
+2026-11-26 21:37:16 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 39/100][Train] Loss = -233970117793533216.0000, Sparsity = 0.0038
+2026-11-26 21:37:31 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 39/100][Val] HR@10 = 0.2008, NDCG@10 = 0.0262, Recall@10 = 0.0147
+2026-11-26 21:37:31 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 40 starts ! ---------------
+2026-11-26 21:39:39 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 126.9909
+2026-11-26 21:39:39 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 40/100][Train] Loss = -420758825021350592.0000, Sparsity = 0.0036
+2026-11-26 21:39:54 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 40/100][Val] HR@10 = 0.2022, NDCG@10 = 0.0263, Recall@10 = 0.0148
+2026-11-26 21:39:54 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 41 starts ! ---------------
+2026-11-26 21:41:47 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 112.0579
+2026-11-26 21:41:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 41/100][Train] Loss = -741996059176613632.0000, Sparsity = 0.0034
+2026-11-26 21:42:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 41/100][Val] HR@10 = 0.2033, NDCG@10 = 0.0264, Recall@10 = 0.0149
+2026-11-26 21:42:01 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 42 starts ! ---------------
+2026-11-26 21:43:56 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 113.1809
+2026-11-26 21:43:56 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 42/100][Train] Loss = -1284003673341850112.0000, Sparsity = 0.0037
+2026-11-26 21:44:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 42/100][Val] HR@10 = 0.2038, NDCG@10 = 0.0265, Recall@10 = 0.0149
+2026-11-26 21:44:09 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 43 starts ! ---------------
+2026-11-26 21:46:08 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.8051
+2026-11-26 21:46:08 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 43/100][Train] Loss = -2181809244528076800.0000, Sparsity = 0.0038
+2026-11-26 21:46:24 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 43/100][Val] HR@10 = 0.2041, NDCG@10 = 0.0264, Recall@10 = 0.0148
+2026-11-26 21:46:24 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 44 starts ! ---------------
+2026-11-26 21:48:36 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 130.3746
+2026-11-26 21:48:36 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 44/100][Train] Loss = -3642770716045766656.0000, Sparsity = 0.0042
+2026-11-26 21:48:52 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 44/100][Val] HR@10 = 0.2030, NDCG@10 = 0.0265, Recall@10 = 0.0148
+2026-11-26 21:48:52 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 45 starts ! ---------------
+2026-11-26 21:50:51 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.9115
+2026-11-26 21:50:51 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 45/100][Train] Loss = -5979704982460908544.0000, Sparsity = 0.0040
+2026-11-26 21:51:10 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 45/100][Val] HR@10 = 0.2038, NDCG@10 = 0.0268, Recall@10 = 0.0149
+2026-11-26 21:51:10 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 46 starts ! ---------------
+2026-11-26 21:53:09 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 116.8387
+2026-11-26 21:53:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 46/100][Train] Loss = -9656479625054945280.0000, Sparsity = 0.0040
+2026-11-26 21:53:22 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 46/100][Val] HR@10 = 0.2060, NDCG@10 = 0.0270, Recall@10 = 0.0149
+2026-11-26 21:53:22 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 47 starts ! ---------------
+2026-11-26 21:55:19 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 115.7692
+2026-11-26 21:55:19 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 47/100][Train] Loss = -15349624113809094656.0000, Sparsity = 0.0041
+2026-11-26 21:55:35 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 47/100][Val] HR@10 = 0.2068, NDCG@10 = 0.0270, Recall@10 = 0.0151
+2026-11-26 21:55:35 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 48 starts ! ---------------
+2026-11-26 21:57:37 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.0086
+2026-11-26 21:57:37 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 48/100][Train] Loss = -24030116454830764032.0000, Sparsity = 0.0042
+2026-11-26 21:57:51 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 48/100][Val] HR@10 = 0.2085, NDCG@10 = 0.0274, Recall@10 = 0.0154
+2026-11-26 21:57:51 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 49 starts ! ---------------
+2026-11-26 21:59:49 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.3978
+2026-11-26 21:59:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 49/100][Train] Loss = -37070098534857662464.0000, Sparsity = 0.0041
+2026-11-26 22:00:07 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 49/100][Val] HR@10 = 0.2109, NDCG@10 = 0.0276, Recall@10 = 0.0155
+2026-11-26 22:00:07 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 50 starts ! ---------------
+2026-11-26 22:02:10 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 121.0467
+2026-11-26 22:02:10 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 50/100][Train] Loss = -56379769008360718336.0000, Sparsity = 0.0041
+2026-11-26 22:02:25 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 50/100][Val] HR@10 = 0.2123, NDCG@10 = 0.0279, Recall@10 = 0.0157
+2026-11-26 22:02:25 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 51 starts ! ---------------
+2026-11-26 22:04:31 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 125.0228
+2026-11-26 22:04:31 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 51/100][Train] Loss = -84580110590927667200.0000, Sparsity = 0.0040
+2026-11-26 22:04:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 51/100][Val] HR@10 = 0.2152, NDCG@10 = 0.0282, Recall@10 = 0.0159
+2026-11-26 22:04:47 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 52 starts ! ---------------
+2026-11-26 22:06:49 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.4548
+2026-11-26 22:06:49 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 52/100][Train] Loss = -125217316106758635520.0000, Sparsity = 0.0043
+2026-11-26 22:07:03 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 52/100][Val] HR@10 = 0.2151, NDCG@10 = 0.0282, Recall@10 = 0.0159
+2026-11-26 22:07:03 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 53 starts ! ---------------
+2026-11-26 22:09:00 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 115.8669
+2026-11-26 22:09:00 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 53/100][Train] Loss = -183024804104750858240.0000, Sparsity = 0.0045
+2026-11-26 22:09:16 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 53/100][Val] HR@10 = 0.2177, NDCG@10 = 0.0285, Recall@10 = 0.0161
+2026-11-26 22:09:16 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 54 starts ! ---------------
+2026-11-26 22:11:14 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.3774
+2026-11-26 22:11:14 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 54/100][Train] Loss = -264238321360869097472.0000, Sparsity = 0.0047
+2026-11-26 22:11:26 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 54/100][Val] HR@10 = 0.2202, NDCG@10 = 0.0288, Recall@10 = 0.0162
+2026-11-26 22:11:26 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 55 starts ! ---------------
+2026-11-26 22:13:25 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 117.2906
+2026-11-26 22:13:25 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 55/100][Train] Loss = -376969187501235372032.0000, Sparsity = 0.0048
+2026-11-26 22:13:43 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 55/100][Val] HR@10 = 0.2199, NDCG@10 = 0.0288, Recall@10 = 0.0162
+2026-11-26 22:13:43 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 56 starts ! ---------------
+2026-11-26 22:15:48 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 123.9017
+2026-11-26 22:15:48 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 56/100][Train] Loss = -531639456069853249536.0000, Sparsity = 0.0049
+2026-11-26 22:16:02 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 56/100][Val] HR@10 = 0.2220, NDCG@10 = 0.0290, Recall@10 = 0.0163
+2026-11-26 22:16:02 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 57 starts ! ---------------
+2026-11-26 22:18:04 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.1660
+2026-11-26 22:18:04 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 57/100][Train] Loss = -741481842327539417088.0000, Sparsity = 0.0050
+2026-11-26 22:18:19 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 57/100][Val] HR@10 = 0.2204, NDCG@10 = 0.0289, Recall@10 = 0.0162
+2026-11-26 22:18:19 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 58 starts ! ---------------
+2026-11-26 22:20:15 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 113.6492
+2026-11-26 22:20:15 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 58/100][Train] Loss = -1023104992773378408448.0000, Sparsity = 0.0050
+2026-11-26 22:20:27 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 58/100][Val] HR@10 = 0.2225, NDCG@10 = 0.0292, Recall@10 = 0.0163
+2026-11-26 22:20:27 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 59 starts ! ---------------
+2026-11-26 22:22:21 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 112.7759
+2026-11-26 22:22:21 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 59/100][Train] Loss = -1397123091384541118464.0000, Sparsity = 0.0051
+2026-11-26 22:22:35 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 59/100][Val] HR@10 = 0.2227, NDCG@10 = 0.0294, Recall@10 = 0.0164
+2026-11-26 22:22:35 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 60 starts ! ---------------
+2026-11-26 22:24:30 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 114.0596
+2026-11-26 22:24:30 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 60/100][Train] Loss = -1888846174481948344320.0000, Sparsity = 0.0050
+2026-11-26 22:24:44 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 60/100][Val] HR@10 = 0.2239, NDCG@10 = 0.0295, Recall@10 = 0.0165
+2026-11-26 22:24:44 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 61 starts ! ---------------
+2026-11-26 22:26:45 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 118.6376
+2026-11-26 22:26:45 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 61/100][Train] Loss = -2529024784817363353600.0000, Sparsity = 0.0051
+2026-11-26 22:27:03 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 61/100][Val] HR@10 = 0.2234, NDCG@10 = 0.0295, Recall@10 = 0.0164
+2026-11-26 22:27:03 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 62 starts ! ---------------
+2026-11-26 22:28:59 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 112.6584
+2026-11-26 22:28:59 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 62/100][Train] Loss = -3354640214293764636672.0000, Sparsity = 0.0055
+2026-11-26 22:29:14 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 62/100][Val] HR@10 = 0.2225, NDCG@10 = 0.0295, Recall@10 = 0.0163
+2026-11-26 22:29:14 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 63 starts ! ---------------
+2026-11-26 22:31:11 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 116.0450
+2026-11-26 22:31:11 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 63/100][Train] Loss = -4409729045001083027456.0000, Sparsity = 0.0052
+2026-11-26 22:31:26 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 63/100][Val] HR@10 = 0.2229, NDCG@10 = 0.0296, Recall@10 = 0.0164
+2026-11-26 22:31:26 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 64 starts ! ---------------
+2026-11-26 22:33:21 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 114.2869
+2026-11-26 22:33:21 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 64/100][Train] Loss = -5746226194389868216320.0000, Sparsity = 0.0056
+2026-11-26 22:33:35 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 64/100][Val] HR@10 = 0.2247, NDCG@10 = 0.0298, Recall@10 = 0.0165
+2026-11-26 22:33:35 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 65 starts ! ---------------
+2026-11-26 22:35:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 116.2490
+2026-11-26 22:35:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 65/100][Train] Loss = -7424811728047969402880.0000, Sparsity = 0.0055
+2026-11-26 22:35:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 65/100][Val] HR@10 = 0.2262, NDCG@10 = 0.0299, Recall@10 = 0.0166
+2026-11-26 22:35:47 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 66 starts ! ---------------
+2026-11-26 22:37:50 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.9705
+2026-11-26 22:37:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 66/100][Train] Loss = -9515741123833925468160.0000, Sparsity = 0.0056
+2026-11-26 22:38:05 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 66/100][Val] HR@10 = 0.2265, NDCG@10 = 0.0299, Recall@10 = 0.0165
+2026-11-26 22:38:05 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 67 starts ! ---------------
+2026-11-26 22:40:11 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 123.9447
+2026-11-26 22:40:11 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 67/100][Train] Loss = -12099637251276172951552.0000, Sparsity = 0.0052
+2026-11-26 22:40:27 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 67/100][Val] HR@10 = 0.2278, NDCG@10 = 0.0301, Recall@10 = 0.0166
+2026-11-26 22:40:27 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 68 starts ! ---------------
+2026-11-26 22:42:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 122.6871
+2026-11-26 22:42:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 68/100][Train] Loss = -15268227428310444933120.0000, Sparsity = 0.0059
+2026-11-26 22:42:48 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 68/100][Val] HR@10 = 0.2292, NDCG@10 = 0.0303, Recall@10 = 0.0168
+2026-11-26 22:42:48 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 69 starts ! ---------------
+2026-11-26 22:44:50 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 120.3868
+2026-11-26 22:44:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 69/100][Train] Loss = -19124993748572387147776.0000, Sparsity = 0.0058
+2026-11-26 22:45:13 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 69/100][Val] HR@10 = 0.2295, NDCG@10 = 0.0303, Recall@10 = 0.0170
+2026-11-26 22:45:13 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 70 starts ! ---------------
+2026-11-26 22:47:17 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 121.9910
+2026-11-26 22:47:17 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 70/100][Train] Loss = -23785727537258201874432.0000, Sparsity = 0.0061
+2026-11-26 22:47:31 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 70/100][Val] HR@10 = 0.2297, NDCG@10 = 0.0303, Recall@10 = 0.0169
+2026-11-26 22:47:31 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 71 starts ! ---------------
+2026-11-26 22:49:26 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 113.6550
+2026-11-26 22:49:26 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 71/100][Train] Loss = -29378950142194041749504.0000, Sparsity = 0.0058
+2026-11-26 22:49:39 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 71/100][Val] HR@10 = 0.2297, NDCG@10 = 0.0304, Recall@10 = 0.0170
+2026-11-26 22:49:39 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 72 starts ! ---------------
+2026-11-26 22:51:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 111.2803
+2026-11-26 22:51:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 72/100][Train] Loss = -36046203328431575269376.0000, Sparsity = 0.0061
+2026-11-26 22:51:47 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 72/100][Val] HR@10 = 0.2302, NDCG@10 = 0.0304, Recall@10 = 0.0170
+2026-11-26 22:51:47 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 73 starts ! ---------------
+2026-11-26 22:53:40 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 112.2288
+2026-11-26 22:53:40 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 73/100][Train] Loss = -43942160866263590502400.0000, Sparsity = 0.0060
+2026-11-26 22:53:53 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 73/100][Val] HR@10 = 0.2318, NDCG@10 = 0.0306, Recall@10 = 0.0170
+2026-11-26 22:53:53 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 74 starts ! ---------------
+2026-11-26 22:55:49 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 113.8430
+2026-11-26 22:55:49 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 74/100][Train] Loss = -53234578217173323350016.0000, Sparsity = 0.0060
+2026-11-26 22:56:04 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 74/100][Val] HR@10 = 0.2313, NDCG@10 = 0.0305, Recall@10 = 0.0171
+2026-11-26 22:56:04 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 75 starts ! ---------------
+2026-11-26 22:58:01 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 116.1119
+2026-11-26 22:58:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 75/100][Train] Loss = -64104053398473917071360.0000, Sparsity = 0.0063
+2026-11-26 22:58:16 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 75/100][Val] HR@10 = 0.2316, NDCG@10 = 0.0306, Recall@10 = 0.0171
+2026-11-26 22:58:16 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 76 starts ! ---------------
+2026-11-26 23:00:45 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 147.1793
+2026-11-26 23:00:45 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 76/100][Train] Loss = -76743574903491605299200.0000, Sparsity = 0.0066
+2026-11-26 23:00:59 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 76/100][Val] HR@10 = 0.2320, NDCG@10 = 0.0306, Recall@10 = 0.0172
+2026-11-26 23:00:59 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 77 starts ! ---------------
+2026-11-26 23:03:38 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 156.6072
+2026-11-26 23:03:38 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 77/100][Train] Loss = -91357888192505402359808.0000, Sparsity = 0.0062
+2026-11-26 23:03:51 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 77/100][Val] HR@10 = 0.2316, NDCG@10 = 0.0306, Recall@10 = 0.0172
+2026-11-26 23:03:51 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 78 starts ! ---------------
+2026-11-26 23:06:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 159.3797
+2026-11-26 23:06:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 78/100][Train] Loss = -108162668496151858118656.0000, Sparsity = 0.0064
+2026-11-26 23:06:49 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 78/100][Val] HR@10 = 0.2310, NDCG@10 = 0.0305, Recall@10 = 0.0171
+2026-11-26 23:06:49 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 79 starts ! ---------------
+2026-11-26 23:09:31 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 161.2333
+2026-11-26 23:09:31 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 79/100][Train] Loss = -127383477515282244698112.0000, Sparsity = 0.0066
+2026-11-26 23:09:46 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 79/100][Val] HR@10 = 0.2303, NDCG@10 = 0.0305, Recall@10 = 0.0170
+2026-11-26 23:09:46 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 80 starts ! ---------------
+2026-11-26 23:12:25 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 157.0729
+2026-11-26 23:12:25 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 80/100][Train] Loss = -149254551925619381239808.0000, Sparsity = 0.0067
+2026-11-26 23:12:39 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 80/100][Val] HR@10 = 0.2312, NDCG@10 = 0.0306, Recall@10 = 0.0170
+2026-11-26 23:12:39 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 81 starts ! ---------------
+2026-11-26 23:17:49 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 178.2261
+2026-11-26 23:17:49 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 81/100][Train] Loss = -174017407745653668315136.0000, Sparsity = 0.0065
+2026-11-26 23:18:06 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 81/100][Val] HR@10 = 0.2328, NDCG@10 = 0.0309, Recall@10 = 0.0171
+2026-11-26 23:18:06 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 82 starts ! ---------------
+2026-11-26 23:20:54 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 165.6681
+2026-11-26 23:20:54 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 82/100][Train] Loss = -201919298881934646575104.0000, Sparsity = 0.0069
+2026-11-26 23:21:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 82/100][Val] HR@10 = 0.2333, NDCG@10 = 0.0310, Recall@10 = 0.0172
+2026-11-26 23:21:09 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 83 starts ! ---------------
+2026-11-26 23:23:56 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 165.2812
+2026-11-26 23:23:56 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 83/100][Train] Loss = -233211532280122405027840.0000, Sparsity = 0.0068
+2026-11-26 23:24:10 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 83/100][Val] HR@10 = 0.2345, NDCG@10 = 0.0311, Recall@10 = 0.0172
+2026-11-26 23:24:10 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 84 starts ! ---------------
+2026-11-26 23:26:48 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 156.4864
+2026-11-26 23:26:48 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 84/100][Train] Loss = -268147686560981653127168.0000, Sparsity = 0.0071
+2026-11-26 23:27:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 84/100][Val] HR@10 = 0.2348, NDCG@10 = 0.0312, Recall@10 = 0.0173
+2026-11-26 23:27:01 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 85 starts ! ---------------
+2026-11-26 23:29:38 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 154.9927
+2026-11-26 23:29:38 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 85/100][Train] Loss = -306981698422736271966208.0000, Sparsity = 0.0071
+2026-11-26 23:29:52 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 85/100][Val] HR@10 = 0.2345, NDCG@10 = 0.0313, Recall@10 = 0.0173
+2026-11-26 23:29:52 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 86 starts ! ---------------
+2026-11-26 23:32:29 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 155.3077
+2026-11-26 23:32:29 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 86/100][Train] Loss = -349965931794942981570560.0000, Sparsity = 0.0068
+2026-11-26 23:32:42 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 86/100][Val] HR@10 = 0.2343, NDCG@10 = 0.0312, Recall@10 = 0.0173
+2026-11-26 23:32:42 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 87 starts ! ---------------
+2026-11-26 23:35:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 167.8920
+2026-11-26 23:35:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 87/100][Train] Loss = -397349167827089050566656.0000, Sparsity = 0.0073
+2026-11-26 23:35:46 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 87/100][Val] HR@10 = 0.2338, NDCG@10 = 0.0312, Recall@10 = 0.0172
+2026-11-26 23:35:46 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 88 starts ! ---------------
+2026-11-26 23:38:21 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 152.6589
+2026-11-26 23:38:21 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 88/100][Train] Loss = -449374663922078395138048.0000, Sparsity = 0.0074
+2026-11-26 23:38:33 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 88/100][Val] HR@10 = 0.2340, NDCG@10 = 0.0313, Recall@10 = 0.0173
+2026-11-26 23:38:33 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 89 starts ! ---------------
+2026-11-26 23:41:09 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 154.8823
+2026-11-26 23:41:09 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 89/100][Train] Loss = -506278096167526721388544.0000, Sparsity = 0.0079
+2026-11-26 23:41:23 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 89/100][Val] HR@10 = 0.2341, NDCG@10 = 0.0313, Recall@10 = 0.0173
+2026-11-26 23:41:23 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 90 starts ! ---------------
+2026-11-26 23:44:02 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 157.2233
+2026-11-26 23:44:02 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 90/100][Train] Loss = -568285687647937725726720.0000, Sparsity = 0.0078
+2026-11-26 23:44:17 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 90/100][Val] HR@10 = 0.2351, NDCG@10 = 0.0314, Recall@10 = 0.0173
+2026-11-26 23:44:17 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 91 starts ! ---------------
+2026-11-26 23:47:01 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 162.6625
+2026-11-26 23:47:01 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 91/100][Train] Loss = -635612296493436722216960.0000, Sparsity = 0.0078
+2026-11-26 23:47:14 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 91/100][Val] HR@10 = 0.2345, NDCG@10 = 0.0314, Recall@10 = 0.0173
+2026-11-26 23:47:14 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 92 starts ! ---------------
+2026-11-26 23:49:57 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 159.6622
+2026-11-26 23:49:57 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 92/100][Train] Loss = -708459718093827729260544.0000, Sparsity = 0.0080
+2026-11-26 23:50:13 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 92/100][Val] HR@10 = 0.2350, NDCG@10 = 0.0314, Recall@10 = 0.0174
+2026-11-26 23:50:13 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 93 starts ! ---------------
+2026-11-26 23:52:50 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 154.7768
+2026-11-26 23:52:50 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 93/100][Train] Loss = -787014885468511682953216.0000, Sparsity = 0.0081
+2026-11-26 23:53:02 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 93/100][Val] HR@10 = 0.2350, NDCG@10 = 0.0315, Recall@10 = 0.0174
+2026-11-26 23:53:02 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 94 starts ! ---------------
+2026-11-26 23:55:40 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 155.8193
+2026-11-26 23:55:40 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 94/100][Train] Loss = -871448509290592386154496.0000, Sparsity = 0.0082
+2026-11-26 23:55:57 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 94/100][Val] HR@10 = 0.2350, NDCG@10 = 0.0315, Recall@10 = 0.0175
+2026-11-26 23:55:57 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 95 starts ! ---------------
+2026-11-26 23:58:34 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 155.1756
+2026-11-26 23:58:34 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 95/100][Train] Loss = -961913513831064695472128.0000, Sparsity = 0.0081
+2026-11-26 23:58:51 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 95/100][Val] HR@10 = 0.2355, NDCG@10 = 0.0314, Recall@10 = 0.0175
+2026-11-26 23:58:51 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 96 starts ! ---------------
+2026-11-27 00:01:38 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 164.8149
+2026-11-27 00:01:38 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 96/100][Train] Loss = -1058544076950029171949568.0000, Sparsity = 0.0083
+2026-11-27 00:01:56 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 96/100][Val] HR@10 = 0.2350, NDCG@10 = 0.0314, Recall@10 = 0.0175
+2026-11-27 00:01:56 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 97 starts ! ---------------
+2026-11-27 00:04:32 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 154.1768
+2026-11-27 00:04:32 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 97/100][Train] Loss = -1161454337134006733111296.0000, Sparsity = 0.0086
+2026-11-27 00:04:48 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 97/100][Val] HR@10 = 0.2360, NDCG@10 = 0.0315, Recall@10 = 0.0176
+2026-11-27 00:04:48 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 98 starts ! ---------------
+2026-11-27 00:07:27 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 156.2475
+2026-11-27 00:07:27 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 98/100][Train] Loss = -1270737635354125472366592.0000, Sparsity = 0.0088
+2026-11-27 00:07:42 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 98/100][Val] HR@10 = 0.2358, NDCG@10 = 0.0315, Recall@10 = 0.0175
+2026-11-27 00:07:42 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 99 starts ! ---------------
+2026-11-27 00:10:21 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 157.1009
+2026-11-27 00:10:21 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 99/100][Train] Loss = -1386465921305200224632832.0000, Sparsity = 0.0083
+2026-11-27 00:10:34 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 99/100][Val] HR@10 = 0.2350, NDCG@10 = 0.0315, Recall@10 = 0.0174
+2026-11-27 00:10:34 Shernices-MacBook-Air-3.local root[14426] INFO --------------- Round 100 starts ! ---------------
+2026-11-27 00:13:08 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 153.2741
+2026-11-27 00:13:08 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 100/100][Train] Loss = -1508689055420641022312448.0000, Sparsity = 0.0086
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO [Epoch 100/100][Val] HR@10 = 0.2345, NDCG@10 = 0.0314, Recall@10 = 0.0173
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO --------------- The model training is finished ---------------
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO [paper2/ml1m.dat][FedRAP] Time consuming: 13024.9294
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO {'alias': 'FedRAP', 'dataset': 'paper2', 'data_file': 'ml1m.dat', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 100, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 0.023776253962702835, 'lr_args': 9.510501585081128, 'latent_dim': 32, 'l2_regularization': 0.0001, 'num_negative': 4, 'lambda': 0.1, 'mu': 0.1, 'regular': 'l1', 'seed': 0, 'type': 'paper2_nodp', 'comment': 'pilot100_lam0.1', 'on_server': False, 'vary_param': 'tanh', 'paper2_eps': 'nodp', 'paper2_dir': '/Users/shernicechetty/paper2-data/dataset/ml1m', 'num_users': 6035, 'num_items': 3430}
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO hit_list: []
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO ndcg_list: []
+2026-11-27 00:13:23 Shernices-MacBook-Air-3.local root[14426] INFO Paper2 mode (eps=nodp): final-round val HR@10 = 0.2345, NDCG@10 = 0.0314, Recall@10 = 0.0173
+FedRAP(
+  (item_personality): Embedding(3430, 32)
+  (item_commonality): Embedding(3430, 32)
+  (affine_output): Linear(in_features=32, out_features=1, bias=True)
+  (logistic): Sigmoid()
+)
+    14847.85 real      9419.45 user      2162.09 sys
+          2418327552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+           136799093  page reclaims
+               13014  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+            39236046  voluntary context switches
+           279334919  involuntary context switches
+     100104814531952  instructions retired
+      30886869454957  cycles elapsed
+          8780942080  peak memory footprint

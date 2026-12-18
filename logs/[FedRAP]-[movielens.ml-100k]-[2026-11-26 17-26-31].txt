@@ -1,0 +1,10 @@
+26-11-26 17:26-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-100k.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 1, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 0.0001, 'lr_args': 1000.0, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.1, 'mu': 0.001, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'paper2_nodp', 'comment': 'seed0', 'on_server': False, 'vary_param': 'tanh', 'paper2_eps': 'nodp', 'paper2_dir': '../datasets/paper2_ml1m/ml1m', 'num_users': 6035, 'num_items': 3430}
+26-11-26 17:26-INFO---------------- Round 1 starts ! ---------------
+26-11-26 17:28-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 89.5987
+26-11-26 17:28-INFO-[Epoch 1/1][Train] Loss = -22.2231, Sparsity = 0.0001
+26-11-26 17:28-INFO---------------- The model training is finished ---------------
+26-11-26 17:28-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 89.5987
+26-11-26 17:28-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-100k.dat', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 1, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 9.7e-05, 'lr_args': 970.0, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.1, 'mu': 0.001, 'regular': 'l1', 'seed': 0, 'type': 'paper2_nodp', 'comment': 'seed0', 'on_server': False, 'vary_param': 'tanh', 'paper2_eps': 'nodp', 'paper2_dir': '../datasets/paper2_ml1m/ml1m', 'num_users': 6035, 'num_items': 3430}
+26-11-26 17:28-INFO-hit_list: []
+26-11-26 17:28-INFO-ndcg_list: []
+26-11-26 17:28-INFO-Paper2 mode (eps=nodp): built-in HR/NDCG skipped

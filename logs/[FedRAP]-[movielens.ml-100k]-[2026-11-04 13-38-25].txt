@@ -1,0 +1,109 @@
+26-11-04 13:38-INFO-The number of users: 943, and of items: 1682.
+26-11-04 13:38-INFO-There are total 100000 interactions, the sparsity is 93.70%.
+26-11-04 13:38-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-100k.dat', 'model_dir': 'results/checkpoints/{}/{}/[{}]Epoch{}.model', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 20, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 0.0001, 'lr_args': 1000.0, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.001, 'regular': 'l1', 'device_id': 0, 'use_cuda': False, 'seed': 0, 'type': 'seed', 'comment': 'diag_lam0', 'on_server': False, 'vary_param': 'tanh', 'num_users': 943, 'num_items': 1682}
+26-11-04 13:38-INFO---------------- Round 1 starts ! ---------------
+26-11-04 13:39-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 49.8244
+26-11-04 13:39-INFO-[Epoch 1/20][Train] Loss = 0.2088, Sparsity = 0.0001
+26-11-04 13:39-INFO-[Epoch 1/20][Test] HR@10 = 0.1485, NDCG@10 = 0.0651
+26-11-04 13:39-INFO-[Epoch 1/20][Validation] HR@10 = 0.1569, NDCG@10 = 0.0689
+26-11-04 13:39-INFO---------------- Round 2 starts ! ---------------
+26-11-04 13:40-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 54.1334
+26-11-04 13:40-INFO-[Epoch 2/20][Train] Loss = 0.1568, Sparsity = 0.0001
+26-11-04 13:40-INFO-[Epoch 2/20][Test] HR@10 = 0.2471, NDCG@10 = 0.1136
+26-11-04 13:40-INFO-[Epoch 2/20][Validation] HR@10 = 0.2641, NDCG@10 = 0.1195
+26-11-04 13:40-INFO---------------- Round 3 starts ! ---------------
+26-11-04 13:41-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 61.3205
+26-11-04 13:41-INFO-[Epoch 3/20][Train] Loss = 0.1280, Sparsity = 0.0001
+26-11-04 13:41-INFO-[Epoch 3/20][Test] HR@10 = 0.3552, NDCG@10 = 0.1748
+26-11-04 13:41-INFO-[Epoch 3/20][Validation] HR@10 = 0.3701, NDCG@10 = 0.1869
+26-11-04 13:41-INFO---------------- Round 4 starts ! ---------------
+26-11-04 13:42-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 47.2703
+26-11-04 13:42-INFO-[Epoch 4/20][Train] Loss = 0.1084, Sparsity = 0.0000
+26-11-04 13:42-INFO-[Epoch 4/20][Test] HR@10 = 0.4390, NDCG@10 = 0.2321
+26-11-04 13:42-INFO-[Epoch 4/20][Validation] HR@10 = 0.4634, NDCG@10 = 0.2531
+26-11-04 13:42-INFO---------------- Round 5 starts ! ---------------
+26-11-04 13:43-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 51.7744
+26-11-04 13:43-INFO-[Epoch 5/20][Train] Loss = 0.0946, Sparsity = 0.0001
+26-11-04 13:43-INFO-[Epoch 5/20][Test] HR@10 = 0.5016, NDCG@10 = 0.2871
+26-11-04 13:43-INFO-[Epoch 5/20][Validation] HR@10 = 0.5355, NDCG@10 = 0.3108
+26-11-04 13:43-INFO---------------- Round 6 starts ! ---------------
+26-11-04 13:44-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 51.0963
+26-11-04 13:44-INFO-[Epoch 6/20][Train] Loss = 0.0839, Sparsity = 0.0001
+26-11-04 13:44-INFO-[Epoch 6/20][Test] HR@10 = 0.5589, NDCG@10 = 0.3375
+26-11-04 13:44-INFO-[Epoch 6/20][Validation] HR@10 = 0.5790, NDCG@10 = 0.3608
+26-11-04 13:44-INFO---------------- Round 7 starts ! ---------------
+26-11-04 13:45-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 46.2500
+26-11-04 13:45-INFO-[Epoch 7/20][Train] Loss = 0.0760, Sparsity = 0.0001
+26-11-04 13:45-INFO-[Epoch 7/20][Test] HR@10 = 0.6034, NDCG@10 = 0.3823
+26-11-04 13:45-INFO-[Epoch 7/20][Validation] HR@10 = 0.6310, NDCG@10 = 0.4043
+26-11-04 13:45-INFO---------------- Round 8 starts ! ---------------
+26-11-04 13:46-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 45.9144
+26-11-04 13:46-INFO-[Epoch 8/20][Train] Loss = 0.0694, Sparsity = 0.0000
+26-11-04 13:46-INFO-[Epoch 8/20][Test] HR@10 = 0.6522, NDCG@10 = 0.4276
+26-11-04 13:46-INFO-[Epoch 8/20][Validation] HR@10 = 0.6702, NDCG@10 = 0.4458
+26-11-04 13:46-INFO---------------- Round 9 starts ! ---------------
+26-11-04 13:47-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 45.6881
+26-11-04 13:47-INFO-[Epoch 9/20][Train] Loss = 0.0642, Sparsity = 0.0000
+26-11-04 13:47-INFO-[Epoch 9/20][Test] HR@10 = 0.6882, NDCG@10 = 0.4707
+26-11-04 13:47-INFO-[Epoch 9/20][Validation] HR@10 = 0.6903, NDCG@10 = 0.4779
+26-11-04 13:47-INFO---------------- Round 10 starts ! ---------------
+26-11-04 13:47-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 45.8430
+26-11-04 13:47-INFO-[Epoch 10/20][Train] Loss = 0.0598, Sparsity = 0.0000
+26-11-04 13:48-INFO-[Epoch 10/20][Test] HR@10 = 0.7179, NDCG@10 = 0.4995
+26-11-04 13:48-INFO-[Epoch 10/20][Validation] HR@10 = 0.7211, NDCG@10 = 0.5118
+26-11-04 13:48-INFO---------------- Round 11 starts ! ---------------
+26-11-04 13:48-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 46.9562
+26-11-04 13:48-INFO-[Epoch 11/20][Train] Loss = 0.0561, Sparsity = 0.0001
+26-11-04 13:48-INFO-[Epoch 11/20][Test] HR@10 = 0.7402, NDCG@10 = 0.5254
+26-11-04 13:48-INFO-[Epoch 11/20][Validation] HR@10 = 0.7423, NDCG@10 = 0.5378
+26-11-04 13:48-INFO---------------- Round 12 starts ! ---------------
+26-11-04 13:49-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 46.4979
+26-11-04 13:49-INFO-[Epoch 12/20][Train] Loss = 0.0530, Sparsity = 0.0001
+26-11-04 13:49-INFO-[Epoch 12/20][Test] HR@10 = 0.7656, NDCG@10 = 0.5522
+26-11-04 13:49-INFO-[Epoch 12/20][Validation] HR@10 = 0.7561, NDCG@10 = 0.5598
+26-11-04 13:49-INFO---------------- Round 13 starts ! ---------------
+26-11-04 13:50-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 46.5646
+26-11-04 13:50-INFO-[Epoch 13/20][Train] Loss = 0.0503, Sparsity = 0.0001
+26-11-04 13:50-INFO-[Epoch 13/20][Test] HR@10 = 0.7879, NDCG@10 = 0.5792
+26-11-04 13:50-INFO-[Epoch 13/20][Validation] HR@10 = 0.7805, NDCG@10 = 0.5866
+26-11-04 13:50-INFO---------------- Round 14 starts ! ---------------
+26-11-04 13:51-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 50.3199
+26-11-04 13:51-INFO-[Epoch 14/20][Train] Loss = 0.0479, Sparsity = 0.0001
+26-11-04 13:51-INFO-[Epoch 14/20][Test] HR@10 = 0.7996, NDCG@10 = 0.6006
+26-11-04 13:51-INFO-[Epoch 14/20][Validation] HR@10 = 0.8006, NDCG@10 = 0.6055
+26-11-04 13:51-INFO---------------- Round 15 starts ! ---------------
+26-11-04 13:52-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 48.1748
+26-11-04 13:52-INFO-[Epoch 15/20][Train] Loss = 0.0458, Sparsity = 0.0001
+26-11-04 13:52-INFO-[Epoch 15/20][Test] HR@10 = 0.8144, NDCG@10 = 0.6172
+26-11-04 13:52-INFO-[Epoch 15/20][Validation] HR@10 = 0.8134, NDCG@10 = 0.6189
+26-11-04 13:52-INFO---------------- Round 16 starts ! ---------------
+26-11-04 13:53-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 48.8267
+26-11-04 13:53-INFO-[Epoch 16/20][Train] Loss = 0.0440, Sparsity = 0.0001
+26-11-04 13:53-INFO-[Epoch 16/20][Test] HR@10 = 0.8229, NDCG@10 = 0.6317
+26-11-04 13:53-INFO-[Epoch 16/20][Validation] HR@10 = 0.8335, NDCG@10 = 0.6388
+26-11-04 13:53-INFO---------------- Round 17 starts ! ---------------
+26-11-04 13:54-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 47.9899
+26-11-04 13:54-INFO-[Epoch 17/20][Train] Loss = 0.0424, Sparsity = 0.0001
+26-11-04 13:54-INFO-[Epoch 17/20][Test] HR@10 = 0.8335, NDCG@10 = 0.6498
+26-11-04 13:54-INFO-[Epoch 17/20][Validation] HR@10 = 0.8452, NDCG@10 = 0.6515
+26-11-04 13:54-INFO---------------- Round 18 starts ! ---------------
+26-11-04 13:55-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 61.0591
+26-11-04 13:55-INFO-[Epoch 18/20][Train] Loss = 0.0410, Sparsity = 0.0001
+26-11-04 13:55-INFO-[Epoch 18/20][Test] HR@10 = 0.8452, NDCG@10 = 0.6677
+26-11-04 13:55-INFO-[Epoch 18/20][Validation] HR@10 = 0.8515, NDCG@10 = 0.6688
+26-11-04 13:55-INFO---------------- Round 19 starts ! ---------------
+26-11-04 13:56-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 59.7249
+26-11-04 13:56-INFO-[Epoch 19/20][Train] Loss = 0.0397, Sparsity = 0.0001
+26-11-04 13:57-INFO-[Epoch 19/20][Test] HR@10 = 0.8568, NDCG@10 = 0.6817
+26-11-04 13:57-INFO-[Epoch 19/20][Validation] HR@10 = 0.8600, NDCG@10 = 0.6820
+26-11-04 13:57-INFO---------------- Round 20 starts ! ---------------
+26-11-04 13:57-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 41.6907
+26-11-04 13:57-INFO-[Epoch 20/20][Train] Loss = 0.0385, Sparsity = 0.0001
+26-11-04 13:57-INFO-[Epoch 20/20][Test] HR@10 = 0.8727, NDCG@10 = 0.6964
+26-11-04 13:57-INFO-[Epoch 20/20][Validation] HR@10 = 0.8706, NDCG@10 = 0.6953
+26-11-04 13:57-INFO---------------- The model training is finished ---------------
+26-11-04 13:57-INFO-[movielens/ml-100k.dat][FedRAP] Time consuming: 996.9197
+26-11-04 13:57-INFO-{'alias': 'FedRAP', 'dataset': 'movielens', 'data_file': 'ml-100k.dat', 'clients_sample_ratio': 1.0, 'top_k': 10, 'decay_rate': 0.97, 'num_round': 20, 'local_epoch': 10, 'tol': 0.0001, 'batch_size': 2048, 'lr_network': 5.437943429267468e-05, 'lr_args': 543.7943429267472, 'latent_dim': 32, 'l2_regularization': 1e-06, 'num_negative': 4, 'lambda': 0.0, 'mu': 0.001, 'regular': 'l1', 'seed': 0, 'type': 'seed', 'comment': 'diag_lam0', 'on_server': False, 'vary_param': 'tanh', 'num_users': 943, 'num_items': 1682}
+26-11-04 13:57-INFO-hit_list: [0.14846235418875928, 0.24708377518557795, 0.3552492046659597, 0.43902439024390244, 0.5015906680805938, 0.5588547189819725, 0.6033934252386002, 0.6521739130434783, 0.6882290562036055, 0.7179215270413574, 0.7401908801696713, 0.7656415694591728, 0.7879109225874867, 0.799575821845175, 0.8144220572640509, 0.8229056203605515, 0.8335100742311771, 0.8451749734888653, 0.8568398727465536, 0.8727465535524921]
+26-11-04 13:57-INFO-ndcg_list: [np.float64(0.06512124138996514), np.float64(0.11362672517948987), np.float64(0.1747700533649232), np.float64(0.23211187675481415), np.float64(0.2871451645506054), np.float64(0.3375030584728169), np.float64(0.3822705065328286), np.float64(0.42758966767686696), np.float64(0.47069293976667703), np.float64(0.49953886696324623), np.float64(0.5254155213128414), np.float64(0.5522460450414286), np.float64(0.579158018080603), np.float64(0.6005809357889791), np.float64(0.6172378550236827), np.float64(0.6316695164569462), np.float64(0.6497660958307371), np.float64(0.6676597765835265), np.float64(0.6817454073675411), np.float64(0.6964122147692372)]
+26-11-04 13:57-INFO-Best test hr: 0.8727, ndcg: 0.6964 at round 19
